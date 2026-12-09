@@ -1,0 +1,3659 @@
+[
+[
+"GET /",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1021",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\">",
+"  <img class=\"logo\" src=\"/static/icone-180.png\" alt=\"Mon école\">",
+"  <form id=\"code\" class=\"card\">",
+"    <label for=\"slug\">Code du quiz</label>",
+"    <input id=\"slug\" name=\"slug\" autocomplete=\"off\" autocapitalize=\"none\" spellcheck=\"false\" placeholder=\"nom-du-quiz\" required>",
+"    <button type=\"submit\">Rejoindre</button>",
+"  </form>",
+"</main>",
+"<script src=\"/static/accueil.js?v=1\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /equipes",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "819",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"player\" data-slug=\"equipes\">",
+"<link rel=\"stylesheet\" href=\"/static/joueur.css?v=4\">",
+"<div id=\"app\" class=\"tel\"><main class=\"attente\"><p>Connexion…</p></main></div>",
+"<script src=\"/static/joueur.js?v=11\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /solo",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "816",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"player\" data-slug=\"solo\">",
+"<link rel=\"stylesheet\" href=\"/static/joueur.css?v=4\">",
+"<div id=\"app\" class=\"tel\"><main class=\"attente\"><p>Connexion…</p></main></div>",
+"<script src=\"/static/joueur.js?v=11\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ferme",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /trop",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /inconnu",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /a/b/c",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /Majuscule",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran sans en-tête",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/plain; charset=utf-8",
+"content-length": "17",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"Accès réservé."
+]
+}
+],
+[
+"GET /ecran/equipes sans en-tête",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/plain; charset=utf-8",
+"content-length": "17",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"Accès réservé."
+]
+}
+],
+[
+"GET /ecran/equipes/etat sans en-tête",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/plain; charset=utf-8",
+"content-length": "17",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"Accès réservé."
+]
+}
+],
+[
+"GET /ecran/",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "927",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · écrans</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home list\">",
+"  <h1>Quiz en ligne</h1>",
+"  <ul><li><a href=\"/ecran/equipes\">Essai</a> <code>equipes</code> · 2 questions</li><li><a href=\"/ecran/solo\">Essai</a> <code>solo</code> · 2 questions</li></ul>",
+"  <h1>Parties terminées</h1>",
+"  <ul><li>Aucune pour le moment.</li></ul>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/equipes",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1355",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai · écran</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"host\" data-slug=\"equipes\" data-base=\"/ecran\">",
+"<link rel=\"stylesheet\" href=\"/static/ecran.css?v=5\">",
+"<div id=\"app\" class=\"ecran\"></div>",
+"<canvas id=\"confetti\" aria-hidden=\"true\"></canvas>",
+"<nav id=\"controls\">",
+"  <button data-action=\"suivant\" title=\"Flèche droite, espace ou télécommande\">Suivant →</button>",
+"  <button data-action=\"joueurs\" title=\"Chercher et retirer un nom (touche J)\">Joueurs</button>",
+"  <button data-action=\"recommencer\" data-confirm=\"Recommencer la partie en gardant les équipes ?\">Recommencer</button>",
+"  <button data-action=\"effacer\" data-confirm=\"Tout effacer, équipes comprises ?\">Tout effacer</button>",
+"  <button data-action=\"plein-ecran\">Plein écran</button>",
+"</nav>",
+"<script src=\"/static/ecran.js?v=13\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/equipes/etat",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /ecran/equipes/autre",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/inconnu",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/resultats/absent",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/resultats/A.B",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer/equipes",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1028",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai · écran</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" data-slug=\"equipes\">",
+"<main class=\"home\">",
+"  <form id=\"code-hote\" class=\"card\">",
+"    <label for=\"code\">Code de l'écran</label>",
+"    <input id=\"code\" autocomplete=\"off\" autocapitalize=\"characters\" spellcheck=\"false\" maxlength=\"12\" required autofocus>",
+"    <p class=\"error\" id=\"err\" hidden></p>",
+"    <button type=\"submit\">Ouvrir l'écran</button>",
+"  </form>",
+"</main>",
+"<script src=\"/static/animer.js?v=1\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer/equipes/etat",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1028",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai · écran</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" data-slug=\"equipes\">",
+"<main class=\"home\">",
+"  <form id=\"code-hote\" class=\"card\">",
+"    <label for=\"code\">Code de l'écran</label>",
+"    <input id=\"code\" autocomplete=\"off\" autocapitalize=\"characters\" spellcheck=\"false\" maxlength=\"12\" required autofocus>",
+"    <p class=\"error\" id=\"err\" hidden></p>",
+"    <button type=\"submit\">Ouvrir l'écran</button>",
+"  </form>",
+"</main>",
+"<script src=\"/static/animer.js?v=1\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer/equipes/autre",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1028",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai · écran</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" data-slug=\"equipes\">",
+"<main class=\"home\">",
+"  <form id=\"code-hote\" class=\"card\">",
+"    <label for=\"code\">Code de l'écran</label>",
+"    <input id=\"code\" autocomplete=\"off\" autocapitalize=\"characters\" spellcheck=\"false\" maxlength=\"12\" required autofocus>",
+"    <p class=\"error\" id=\"err\" hidden></p>",
+"    <button type=\"submit\">Ouvrir l'écran</button>",
+"  </form>",
+"</main>",
+"<script src=\"/static/animer.js?v=1\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer/inconnu",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /api/inconnu/etat",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "31",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Quiz introuvable.\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": null}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=faux",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": null}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre mauvais type",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "32",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Requête refusée.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre autre origine",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "32",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Requête refusée.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre autre site",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "32",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Requête refusée.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre illisible",
+{
+"statut": 400,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "33",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Requête illisible.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre liste",
+{
+"statut": 400,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "33",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Requête illisible.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre trop long",
+{
+"statut": 400,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "35",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'",
+"connection": "close"
+},
+"corps": [
+"{\"erreur\": \"Requête trop longue.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre nom vide, bonne origine",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "45",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Choisissez un nom ou un pseudo.\"}"
+]
+}
+],
+[
+"POST /api/inconnu/rejoindre",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "31",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Quiz introuvable.\"}"
+]
+}
+],
+[
+"POST /api/equipes/autre",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "26",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Introuvable.\"}"
+]
+}
+],
+[
+"POST /nulle/part",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "26",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Introuvable.\"}"
+]
+}
+],
+[
+"POST /ecran/equipes/action sans en-tête",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "31",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Accès réservé.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/action sans témoin",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "31",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Accès réservé.\"}"
+]
+}
+],
+[
+"POST /ecran/inconnu/action",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "31",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Quiz introuvable.\"}"
+]
+}
+],
+[
+"POST /ecran/equipes/action action inconnue",
+{
+"statut": 400,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "30",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Action inconnue.\"}"
+]
+}
+],
+[
+"rejoindre equipes Alpha",
+"{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\"}"
+],
+[
+"rejoindre equipes   Bravo   deux ",
+"{\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\"}"
+],
+[
+"rejoindre equipes Charlie <i>",
+"{\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\"}"
+],
+[
+"POST /api/equipes/rejoindre nom pris",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "62",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Ce nom est déjà pris : choisissez-en un autre.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre quatrième",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "38",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"La partie est complète.\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton1> accueil",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3}"
+]
+}
+],
+[
+"GET /ecran/equipes/etat accueil",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre avant la question",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "40",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Les réponses sont closes.\"}"
+]
+}
+],
+[
+"POST /ecran/equipes/action question 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre équipe inconnue",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "64",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Équipe inconnue : rejoignez à nouveau la partie.\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre lettre inconnue",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "32",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Réponse inconnue.\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre a",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre b",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"B\"}"
+]
+}
+],
+[
+"GET /ecran/equipes/etat question en cours",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton1>\", \"<jeton2>\"], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"disque equipes en question parties/equipes.json",
+[
+"{\"phase\": \"question\", \"index\": 0, \"deadline\": \"<t>\", \"teams\": {\"<jeton1>\": \"Alpha\", \"<jeton2>\": \"Bravo deux\", \"<jeton3>\": \"Charlie <i>\"}, \"answers\": {\"0\": {\"<jeton1>\": \"A\", \"<jeton2>\": \"B\"}}, \"times\": {\"0\": {\"<jeton1>\": \"<t>\", \"<jeton2>\": \"<t>\"}}, \"archived\": false}"
+]
+],
+[
+"GET /api/equipes/etat?j=<jeton2> après redémarrage",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"B\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre c, tout le monde a répondu",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fermee\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Charlie <i>\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"GET /ecran/equipes/etat fermée",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"fermee\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton1>\", \"<jeton2>\", \"<jeton3>\"], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /ecran/equipes/action révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton1>\", \"<jeton2>\", \"<jeton3>\"], \"repartition\": {\"A\": [\"Alpha\", \"Charlie <i>\"], \"B\": [\"Bravo deux\"]}, \"classement\": [{\"nom\": \"Alpha\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 1, \"points_question\": 1200, \"arrivee\": 1, \"rang_precedent\": null}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 1, \"points_question\": 1200, \"arrivee\": 3, \"rang_precedent\": null}, {\"nom\": \"Bravo deux\", \"score\": 0, \"bonnes\": 0, \"serie\": 0, \"gain\": 0, \"juste\": false, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 3, \"points_question\": 0, \"arrivee\": 2, \"rang_precedent\": null}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton1> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 1, \"rang_precedent\": null, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 1, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 3, \"points\": 0}}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton2> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"B\", \"score\": 0, \"rang\": 3, \"rang_precedent\": null, \"points_question\": 0, \"bonnes\": 0, \"serie\": 0, \"gain\": 0, \"vitesse\": 0, \"bonus_serie\": 0, \"arrivee\": 2, \"devant\": {\"nom\": \"Charlie <i>\", \"rang\": 1, \"points\": 1200}, \"derriere\": null}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton3> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Charlie <i>\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 1, \"rang_precedent\": null, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 3, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 3, \"points\": 0}}"
+]
+}
+],
+[
+"POST /ecran/equipes/action question 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre a q2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre b q2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /ecran/equipes/action révélation 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton1>\", \"<jeton2>\"], \"repartition\": {\"A\": [\"Alpha\", \"Bravo deux\"], \"B\": []}, \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 3}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 0, \"gain\": 0, \"juste\": null, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 0, \"arrivee\": 3, \"rang_precedent\": 1}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton2> révélation 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 2, \"rang_precedent\": 3, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 2, \"devant\": {\"nom\": \"Alpha\", \"rang\": 1, \"points\": 2450}, \"derriere\": null}"
+]
+}
+],
+[
+"POST /ecran/equipes/action fin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton3>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 3}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 0, \"gain\": 0, \"juste\": null, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 0, \"arrivee\": 3, \"rang_precedent\": 1}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton1> fin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"score\": 2450, \"rang\": 1, \"rang_precedent\": 1, \"points_question\": 1250, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"vitesse\": 200, \"bonus_serie\": 50, \"arrivee\": 1, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 2, \"points\": 1200}}"
+]
+}
+],
+[
+"disque equipes fin parties/equipes.json",
+[
+"{\"phase\": \"fin\", \"index\": 1, \"deadline\": \"<t>\", \"teams\": {\"<jeton1>\": \"Alpha\", \"<jeton2>\": \"Bravo deux\", \"<jeton3>\": \"Charlie <i>\"}, \"answers\": {\"0\": {\"<jeton1>\": \"A\", \"<jeton2>\": \"B\", \"<jeton3>\": \"A\"}, \"1\": {\"<jeton1>\": \"A\", \"<jeton2>\": \"A\"}}, \"times\": {\"0\": {\"<jeton1>\": \"<t>\", \"<jeton2>\": \"<t>\", \"<jeton3>\": \"<t>\"}, \"1\": {\"<jeton1>\": \"<t>\", \"<jeton2>\": \"<t>\"}}, \"archived\": true}"
+]
+],
+[
+"disque equipes fin resultats/equipes-<horodatage>.json",
+[
+"{",
+" \"quiz\": \"equipes\",",
+" \"titre\": \"Essai\",",
+" \"date\": \"<horodatage>\",",
+" \"equipes\": 3,",
+" \"classement\": [",
+"  {",
+"   \"nom\": \"Alpha\",",
+"   \"score\": 2450,",
+"   \"bonnes\": 2,",
+"   \"serie\": 2,",
+"   \"gain\": 1250,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 50,",
+"   \"rang\": 1",
+"  },",
+"  {",
+"   \"nom\": \"Bravo deux\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 1,",
+"   \"gain\": 1200,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  },",
+"  {",
+"   \"nom\": \"Charlie <i>\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 0,",
+"   \"gain\": 0,",
+"   \"juste\": null,",
+"   \"vitesse\": 0,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  }",
+" ],",
+" \"questions\": [",
+"  {",
+"   \"numero\": 1,",
+"   \"texte\": \"Question 1 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Charlie <i>\"",
+"   ]",
+"  },",
+"  {",
+"   \"numero\": 2,",
+"   \"texte\": \"Question 2 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Bravo deux\"",
+"   ]",
+"  }",
+" ]",
+"}"
+]
+],
+[
+"GET /ecran/ après equipes",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · écrans</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home list\">",
+"  <h1>Quiz en ligne</h1>",
+"  <ul><li><a href=\"/ecran/equipes\">Essai</a> <code>equipes</code> · 2 questions</li><li><a href=\"/ecran/solo\">Essai</a> <code>solo</code> · 2 questions</li></ul>",
+"  <h1>Parties terminées</h1>",
+"  <ul><li><a href=\"/ecran/resultats/equipes-<horodatage>\">equipes-<horodatage></a></li></ul>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/resultats/equipes-<horodatage>",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · résultats</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"results\" >",
+"<main class=\"results\">",
+"  <p><a href=\"/ecran/\">← Tous les quiz</a></p>",
+"  <h1>Essai</h1><p class=\"muted\">Partie du <date></p>",
+"  <h2>Classement</h2>",
+"  <table><tr><th>Rang</th><th>Équipe</th><th>Points</th><th>Bonnes réponses</th></tr><tr><td>1</td><td>Alpha</td><td>2450</td><td>2</td></tr><tr><td>2</td><td>Bravo deux</td><td>1200</td><td>1</td></tr><tr><td>2</td><td>Charlie &lt;i&gt;</td><td>1200</td><td>1</td></tr></table>",
+"  <h2>Question par question</h2>",
+"  <p class=\"muted\">En orange : moins de la moitié des équipes a trouvé, la notion mérite un rappel.</p>",
+"  <table><tr><th>N°</th><th>Question</th><th>Réponse</th><th>Justes</th><th>Équipes</th></tr><tr class=\"\"><td>1</td><td>Question 1 ?</td><td>A</td><td>2 / 3</td><td>Alpha, Charlie &lt;i&gt;</td></tr><tr class=\"\"><td>2</td><td>Question 2 ?</td><td>A</td><td>2 / 3</td><td>Alpha, Bravo deux</td></tr></table>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"POST /ecran/equipes/action retirer c",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 2}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton3> retiré",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": null}"
+]
+}
+],
+[
+"POST /ecran/equipes/action recommencer",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton1>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton2>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /ecran/equipes/action effacer",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"disque equipes effacé parties/equipes.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque equipes effacé resultats/equipes-<horodatage>.json",
+[
+"{",
+" \"quiz\": \"equipes\",",
+" \"titre\": \"Essai\",",
+" \"date\": \"<horodatage>\",",
+" \"equipes\": 3,",
+" \"classement\": [",
+"  {",
+"   \"nom\": \"Alpha\",",
+"   \"score\": 2450,",
+"   \"bonnes\": 2,",
+"   \"serie\": 2,",
+"   \"gain\": 1250,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 50,",
+"   \"rang\": 1",
+"  },",
+"  {",
+"   \"nom\": \"Bravo deux\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 1,",
+"   \"gain\": 1200,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  },",
+"  {",
+"   \"nom\": \"Charlie <i>\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 0,",
+"   \"gain\": 0,",
+"   \"juste\": null,",
+"   \"vitesse\": 0,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  }",
+" ],",
+" \"questions\": [",
+"  {",
+"   \"numero\": 1,",
+"   \"texte\": \"Question 1 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Charlie <i>\"",
+"   ]",
+"  },",
+"  {",
+"   \"numero\": 2,",
+"   \"texte\": \"Question 2 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Bravo deux\"",
+"   ]",
+"  }",
+" ]",
+"}"
+]
+],
+[
+"POST /animer/inconnu/code",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "31",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Quiz introuvable.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code faux",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code  abc 123",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "12",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'",
+"set-cookie": "quiz_hote_equipes=f9f37934c6bba0b9617238a8d8361a78b3aad0f8c7f60b88c2e7fadea5519a91; Path=/animer/equipes; Max-Age=604800; HttpOnly; Secure; SameSite=Strict"
+},
+"corps": [
+"{\"ok\": true}"
+]
+}
+],
+[
+"POST /animer/equipes/code MAITRE9",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "12",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'",
+"set-cookie": "quiz_hote_equipes=7fc7b56b893452bc7535aa83c812f407d57fdbe1d0c323e1c0b48fe3d4b61265; Path=/animer/equipes; Max-Age=604800; HttpOnly; Secure; SameSite=Strict"
+},
+"corps": [
+"{\"ok\": true}"
+]
+}
+],
+[
+"GET /animer/equipes avec témoin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1356",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai · écran</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"host\" data-slug=\"equipes\" data-base=\"/animer\">",
+"<link rel=\"stylesheet\" href=\"/static/ecran.css?v=5\">",
+"<div id=\"app\" class=\"ecran\"></div>",
+"<canvas id=\"confetti\" aria-hidden=\"true\"></canvas>",
+"<nav id=\"controls\">",
+"  <button data-action=\"suivant\" title=\"Flèche droite, espace ou télécommande\">Suivant →</button>",
+"  <button data-action=\"joueurs\" title=\"Chercher et retirer un nom (touche J)\">Joueurs</button>",
+"  <button data-action=\"recommencer\" data-confirm=\"Recommencer la partie en gardant les équipes ?\">Recommencer</button>",
+"  <button data-action=\"effacer\" data-confirm=\"Tout effacer, équipes comprises ?\">Tout effacer</button>",
+"  <button data-action=\"plein-ecran\">Plein écran</button>",
+"</nav>",
+"<script src=\"/static/ecran.js?v=13\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer/equipes/etat témoin maître",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /animer/equipes/autre avec témoin",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "804",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Introuvable</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home\"><div class=\"card\">",
+"  <h1>Quiz introuvable</h1><p>Vérifiez le code donné par le formateur.</p>",
+"  <a class=\"button\" href=\"/\">Saisir un autre code</a></div></main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /animer/solo/etat témoin d'un autre quiz",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"content-length": "1025",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Essai · écran</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" data-slug=\"solo\">",
+"<main class=\"home\">",
+"  <form id=\"code-hote\" class=\"card\">",
+"    <label for=\"code\">Code de l'écran</label>",
+"    <input id=\"code\" autocomplete=\"off\" autocapitalize=\"characters\" spellcheck=\"false\" maxlength=\"12\" required autofocus>",
+"    <p class=\"error\" id=\"err\" hidden></p>",
+"    <button type=\"submit\">Ouvrir l'écran</button>",
+"  </form>",
+"</main>",
+"<script src=\"/static/animer.js?v=1\"></script>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/equipes/etat témoin refusé sur /ecran",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/plain; charset=utf-8",
+"content-length": "17",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"Accès réservé."
+]
+}
+],
+[
+"POST /animer/equipes/code essai 1",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 2",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 3",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 4",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 5",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 6",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 7",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 8",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 9",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 10",
+{
+"statut": 403,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "29",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Code incorrect.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code essai 11",
+{
+"statut": 429,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "63",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Trop d'essais : réessayez dans quelques minutes.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code même /64 bloqué",
+{
+"statut": 429,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "63",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Trop d'essais : réessayez dans quelques minutes.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/code autre client",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "12",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'",
+"set-cookie": "quiz_hote_equipes=f9f37934c6bba0b9617238a8d8361a78b3aad0f8c7f60b88c2e7fadea5519a91; Path=/animer/equipes; Max-Age=604800; HttpOnly; Secure; SameSite=Strict"
+},
+"corps": [
+"{\"ok\": true}"
+]
+}
+],
+[
+"rejoindre solo Alpha",
+"{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\"}"
+],
+[
+"rejoindre solo   Bravo   deux ",
+"{\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\"}"
+],
+[
+"rejoindre solo Charlie <i>",
+"{\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\"}"
+],
+[
+"POST /api/solo/rejoindre nom pris",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "62",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Ce nom est déjà pris : choisissez-en un autre.\"}"
+]
+}
+],
+[
+"POST /api/solo/rejoindre quatrième",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "38",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"La partie est complète.\"}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton4> accueil",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3}"
+]
+}
+],
+[
+"GET /ecran/solo/etat accueil",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre avant la question",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "40",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Les réponses sont closes.\"}"
+]
+}
+],
+[
+"POST /ecran/solo/action question 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre équipe inconnue",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "64",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Équipe inconnue : rejoignez à nouveau la partie.\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre lettre inconnue",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "32",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Réponse inconnue.\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre a",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre b",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"B\"}"
+]
+}
+],
+[
+"GET /ecran/solo/etat question en cours",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton4>\", \"<jeton5>\"], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"disque solo en question parties/equipes.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque solo en question parties/solo.json",
+[
+"{\"phase\": \"question\", \"index\": 0, \"deadline\": \"<t>\", \"teams\": {\"<jeton4>\": \"Alpha\", \"<jeton5>\": \"Bravo deux\", \"<jeton6>\": \"Charlie <i>\"}, \"answers\": {\"0\": {\"<jeton4>\": \"A\", \"<jeton5>\": \"B\"}}, \"times\": {\"0\": {\"<jeton4>\": \"<t>\", \"<jeton5>\": \"<t>\"}}, \"archived\": false}"
+]
+],
+[
+"GET /api/solo/etat?j=<jeton5> après redémarrage",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"B\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre c, tout le monde a répondu",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fermee\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Charlie <i>\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"GET /ecran/solo/etat fermée",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"fermee\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton4>\", \"<jeton5>\", \"<jeton6>\"], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"POST /ecran/solo/action révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton4>\", \"<jeton5>\", \"<jeton6>\"], \"repartition\": {\"A\": [\"Alpha\", \"Charlie <i>\"], \"B\": [\"Bravo deux\"]}, \"classement\": [{\"nom\": \"Alpha\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 1, \"points_question\": 1200, \"arrivee\": 1, \"rang_precedent\": null}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 1, \"points_question\": 1200, \"arrivee\": 3, \"rang_precedent\": null}, {\"nom\": \"Bravo deux\", \"score\": 0, \"bonnes\": 0, \"serie\": 0, \"gain\": 0, \"juste\": false, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 3, \"points_question\": 0, \"arrivee\": 2, \"rang_precedent\": null}], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton4> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 1, \"rang_precedent\": null, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 1, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 3, \"points\": 0}}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton5> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"B\", \"score\": 0, \"rang\": 3, \"rang_precedent\": null, \"points_question\": 0, \"bonnes\": 0, \"serie\": 0, \"gain\": 0, \"vitesse\": 0, \"bonus_serie\": 0, \"arrivee\": 2, \"devant\": {\"nom\": \"Charlie <i>\", \"rang\": 1, \"points\": 1200}, \"derriere\": null}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton6> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Charlie <i>\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 1, \"rang_precedent\": null, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 3, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 3, \"points\": 0}}"
+]
+}
+],
+[
+"POST /ecran/solo/action question 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre a q2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /api/solo/repondre b q2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /ecran/solo/action révélation 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton4>\", \"<jeton5>\"], \"repartition\": {\"A\": [\"Alpha\", \"Bravo deux\"], \"B\": []}, \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 3}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 0, \"gain\": 0, \"juste\": null, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 0, \"arrivee\": 3, \"rang_precedent\": 1}], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton5> révélation 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 2, \"rang_precedent\": 3, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 2, \"devant\": {\"nom\": \"Alpha\", \"rang\": 1, \"points\": 2450}, \"derriere\": null}"
+]
+}
+],
+[
+"POST /ecran/solo/action fin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton6>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 3}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 0, \"gain\": 0, \"juste\": null, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 0, \"arrivee\": 3, \"rang_precedent\": 1}], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton4> fin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"score\": 2450, \"rang\": 1, \"rang_precedent\": 1, \"points_question\": 1250, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"vitesse\": 200, \"bonus_serie\": 50, \"arrivee\": 1, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 2, \"points\": 1200}}"
+]
+}
+],
+[
+"disque solo fin parties/equipes.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque solo fin parties/solo.json",
+[
+"{\"phase\": \"fin\", \"index\": 1, \"deadline\": \"<t>\", \"teams\": {\"<jeton4>\": \"Alpha\", \"<jeton5>\": \"Bravo deux\", \"<jeton6>\": \"Charlie <i>\"}, \"answers\": {\"0\": {\"<jeton4>\": \"A\", \"<jeton5>\": \"B\", \"<jeton6>\": \"A\"}, \"1\": {\"<jeton4>\": \"A\", \"<jeton5>\": \"A\"}}, \"times\": {\"0\": {\"<jeton4>\": \"<t>\", \"<jeton5>\": \"<t>\", \"<jeton6>\": \"<t>\"}, \"1\": {\"<jeton4>\": \"<t>\", \"<jeton5>\": \"<t>\"}}, \"archived\": true}"
+]
+],
+[
+"disque solo fin resultats/solo-<horodatage>.json",
+[
+"{",
+" \"quiz\": \"solo\",",
+" \"titre\": \"Essai\",",
+" \"date\": \"<horodatage>\",",
+" \"equipes\": 3,",
+" \"classement\": [",
+"  {",
+"   \"nom\": \"Alpha\",",
+"   \"score\": 2450,",
+"   \"bonnes\": 2,",
+"   \"serie\": 2,",
+"   \"gain\": 1250,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 50,",
+"   \"rang\": 1",
+"  },",
+"  {",
+"   \"nom\": \"Bravo deux\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 1,",
+"   \"gain\": 1200,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  },",
+"  {",
+"   \"nom\": \"Charlie <i>\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 0,",
+"   \"gain\": 0,",
+"   \"juste\": null,",
+"   \"vitesse\": 0,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  }",
+" ],",
+" \"questions\": [",
+"  {",
+"   \"numero\": 1,",
+"   \"texte\": \"Question 1 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Charlie <i>\"",
+"   ]",
+"  },",
+"  {",
+"   \"numero\": 2,",
+"   \"texte\": \"Question 2 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Bravo deux\"",
+"   ]",
+"  }",
+" ]",
+"}"
+]
+],
+[
+"GET /ecran/ après solo",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · écrans</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home list\">",
+"  <h1>Quiz en ligne</h1>",
+"  <ul><li><a href=\"/ecran/equipes\">Essai</a> <code>equipes</code> · 2 questions</li><li><a href=\"/ecran/solo\">Essai</a> <code>solo</code> · 2 questions</li></ul>",
+"  <h1>Parties terminées</h1>",
+"  <ul><li><a href=\"/ecran/resultats/solo-<horodatage>\">solo-<horodatage></a></li></ul>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/resultats/solo-<horodatage>",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · résultats</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"results\" >",
+"<main class=\"results\">",
+"  <p><a href=\"/ecran/\">← Tous les quiz</a></p>",
+"  <h1>Essai</h1><p class=\"muted\">Partie du <date></p>",
+"  <h2>Classement</h2>",
+"  <table><tr><th>Rang</th><th>Équipe</th><th>Points</th><th>Bonnes réponses</th></tr><tr><td>1</td><td>Alpha</td><td>2450</td><td>2</td></tr><tr><td>2</td><td>Bravo deux</td><td>1200</td><td>1</td></tr><tr><td>2</td><td>Charlie &lt;i&gt;</td><td>1200</td><td>1</td></tr></table>",
+"  <h2>Question par question</h2>",
+"  <p class=\"muted\">En orange : moins de la moitié des équipes a trouvé, la notion mérite un rappel.</p>",
+"  <table><tr><th>N°</th><th>Question</th><th>Réponse</th><th>Justes</th><th>Équipes</th></tr><tr class=\"\"><td>1</td><td>Question 1 ?</td><td>A</td><td>2 / 3</td><td>Alpha, Charlie &lt;i&gt;</td></tr><tr class=\"\"><td>2</td><td>Question 2 ?</td><td>A</td><td>2 / 3</td><td>Alpha, Bravo deux</td></tr></table>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"POST /ecran/solo/action retirer c",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 2}], \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"GET /api/solo/etat?j=<jeton6> retiré",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": null}"
+]
+}
+],
+[
+"POST /ecran/solo/action recommencer",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton4>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton5>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"POST /ecran/solo/action effacer",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/solo\", \"solo\": true, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/solo\"}"
+]
+}
+],
+[
+"disque solo effacé parties/equipes.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque solo effacé parties/solo.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque solo effacé resultats/solo-<horodatage>.json",
+[
+"{",
+" \"quiz\": \"solo\",",
+" \"titre\": \"Essai\",",
+" \"date\": \"<horodatage>\",",
+" \"equipes\": 3,",
+" \"classement\": [",
+"  {",
+"   \"nom\": \"Alpha\",",
+"   \"score\": 2450,",
+"   \"bonnes\": 2,",
+"   \"serie\": 2,",
+"   \"gain\": 1250,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 50,",
+"   \"rang\": 1",
+"  },",
+"  {",
+"   \"nom\": \"Bravo deux\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 1,",
+"   \"gain\": 1200,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  },",
+"  {",
+"   \"nom\": \"Charlie <i>\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 0,",
+"   \"gain\": 0,",
+"   \"juste\": null,",
+"   \"vitesse\": 0,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  }",
+" ],",
+" \"questions\": [",
+"  {",
+"   \"numero\": 1,",
+"   \"texte\": \"Question 1 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Charlie <i>\"",
+"   ]",
+"  },",
+"  {",
+"   \"numero\": 2,",
+"   \"texte\": \"Question 2 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Bravo deux\"",
+"   ]",
+"  }",
+" ]",
+"}"
+]
+],
+[
+"rejoindre equipes Alpha",
+"{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\"}"
+],
+[
+"rejoindre equipes   Bravo   deux ",
+"{\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\"}"
+],
+[
+"rejoindre equipes Charlie <i>",
+"{\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\"}"
+],
+[
+"POST /api/equipes/rejoindre nom pris",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "62",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Ce nom est déjà pris : choisissez-en un autre.\"}"
+]
+}
+],
+[
+"POST /api/equipes/rejoindre quatrième",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "38",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"La partie est complète.\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton7> accueil",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3}"
+]
+}
+],
+[
+"GET /animer/equipes/etat accueil",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre avant la question",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "40",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Les réponses sont closes.\"}"
+]
+}
+],
+[
+"POST /animer/equipes/action question 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre équipe inconnue",
+{
+"statut": 404,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "64",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Équipe inconnue : rejoignez à nouveau la partie.\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre lettre inconnue",
+{
+"statut": 409,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"content-length": "32",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"erreur\": \"Réponse inconnue.\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre a",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre b",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"B\"}"
+]
+}
+],
+[
+"GET /animer/equipes/etat question en cours",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton7>\", \"<jeton8>\"], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"disque equipes en question parties/equipes.json",
+[
+"{\"phase\": \"question\", \"index\": 0, \"deadline\": \"<t>\", \"teams\": {\"<jeton7>\": \"Alpha\", \"<jeton8>\": \"Bravo deux\", \"<jeton9>\": \"Charlie <i>\"}, \"answers\": {\"0\": {\"<jeton7>\": \"A\", \"<jeton8>\": \"B\"}}, \"times\": {\"0\": {\"<jeton7>\": \"<t>\", \"<jeton8>\": \"<t>\"}}, \"archived\": false}"
+]
+],
+[
+"disque equipes en question parties/solo.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"GET /api/equipes/etat?j=<jeton8> après redémarrage",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"B\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre c, tout le monde a répondu",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fermee\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Charlie <i>\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"GET /animer/equipes/etat fermée",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"fermee\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton7>\", \"<jeton8>\", \"<jeton9>\"], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /animer/equipes/action révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton7>\", \"<jeton8>\", \"<jeton9>\"], \"repartition\": {\"A\": [\"Alpha\", \"Charlie <i>\"], \"B\": [\"Bravo deux\"]}, \"classement\": [{\"nom\": \"Alpha\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 1, \"points_question\": 1200, \"arrivee\": 1, \"rang_precedent\": null}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 1, \"points_question\": 1200, \"arrivee\": 3, \"rang_precedent\": null}, {\"nom\": \"Bravo deux\", \"score\": 0, \"bonnes\": 0, \"serie\": 0, \"gain\": 0, \"juste\": false, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 3, \"points_question\": 0, \"arrivee\": 2, \"rang_precedent\": null}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton7> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 1, \"rang_precedent\": null, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 1, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 3, \"points\": 0}}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton8> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"B\", \"score\": 0, \"rang\": 3, \"rang_precedent\": null, \"points_question\": 0, \"bonnes\": 0, \"serie\": 0, \"gain\": 0, \"vitesse\": 0, \"bonus_serie\": 0, \"arrivee\": 2, \"devant\": {\"nom\": \"Charlie <i>\", \"rang\": 1, \"points\": 1200}, \"derriere\": null}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton9> révélation 1",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Charlie <i>\", \"equipes\": 3, \"question\": {\"numero\": 1, \"total\": 2, \"texte\": \"Question 1 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 1, \"rang_precedent\": null, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 3, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 3, \"points\": 0}}"
+]
+}
+],
+[
+"POST /animer/equipes/action question 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ont_repondu\": [], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre a q2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /api/equipes/repondre b q2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"question\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": \"<t>\", \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"]}, \"restant\": \"<t>\", \"ma_reponse\": \"A\"}"
+]
+}
+],
+[
+"POST /animer/equipes/action révélation 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ont_repondu\": [\"<jeton7>\", \"<jeton8>\"], \"repartition\": {\"A\": [\"Alpha\", \"Bravo deux\"], \"B\": []}, \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 3}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 0, \"gain\": 0, \"juste\": null, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 0, \"arrivee\": 3, \"rang_precedent\": 1}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton8> révélation 2",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"reponse\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Bravo deux\", \"equipes\": 3, \"question\": {\"numero\": 2, \"total\": 2, \"texte\": \"Question 2 ?\", \"choix\": [\"Oui\", \"Non\"], \"bonne\": \"A\", \"explication\": \"\"}, \"restant\": \"<t>\", \"ma_reponse\": \"A\", \"score\": 1200, \"rang\": 2, \"rang_precedent\": 3, \"points_question\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"vitesse\": 200, \"bonus_serie\": 0, \"arrivee\": 2, \"devant\": {\"nom\": \"Alpha\", \"rang\": 1, \"points\": 2450}, \"derriere\": null}"
+]
+}
+],
+[
+"POST /animer/equipes/action fin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}, {\"jeton\": \"<jeton9>\", \"nom\": \"Charlie <i>\", \"arrivee\": 3}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 3}, {\"nom\": \"Charlie <i>\", \"score\": 1200, \"bonnes\": 1, \"serie\": 0, \"gain\": 0, \"juste\": null, \"vitesse\": 0, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 0, \"arrivee\": 3, \"rang_precedent\": 1}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton7> fin",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": \"Alpha\", \"equipes\": 3, \"score\": 2450, \"rang\": 1, \"rang_precedent\": 1, \"points_question\": 1250, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"vitesse\": 200, \"bonus_serie\": 50, \"arrivee\": 1, \"devant\": null, \"derriere\": {\"nom\": \"Bravo deux\", \"rang\": 2, \"points\": 1200}}"
+]
+}
+],
+[
+"disque equipes fin parties/equipes.json",
+[
+"{\"phase\": \"fin\", \"index\": 1, \"deadline\": \"<t>\", \"teams\": {\"<jeton7>\": \"Alpha\", \"<jeton8>\": \"Bravo deux\", \"<jeton9>\": \"Charlie <i>\"}, \"answers\": {\"0\": {\"<jeton7>\": \"A\", \"<jeton8>\": \"B\", \"<jeton9>\": \"A\"}, \"1\": {\"<jeton7>\": \"A\", \"<jeton8>\": \"A\"}}, \"times\": {\"0\": {\"<jeton7>\": \"<t>\", \"<jeton8>\": \"<t>\", \"<jeton9>\": \"<t>\"}, \"1\": {\"<jeton7>\": \"<t>\", \"<jeton8>\": \"<t>\"}}, \"archived\": true}"
+]
+],
+[
+"disque equipes fin parties/solo.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque equipes fin resultats/equipes-<horodatage>.json",
+[
+"{",
+" \"quiz\": \"equipes\",",
+" \"titre\": \"Essai\",",
+" \"date\": \"<horodatage>\",",
+" \"equipes\": 3,",
+" \"classement\": [",
+"  {",
+"   \"nom\": \"Alpha\",",
+"   \"score\": 2450,",
+"   \"bonnes\": 2,",
+"   \"serie\": 2,",
+"   \"gain\": 1250,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 50,",
+"   \"rang\": 1",
+"  },",
+"  {",
+"   \"nom\": \"Bravo deux\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 1,",
+"   \"gain\": 1200,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  },",
+"  {",
+"   \"nom\": \"Charlie <i>\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 0,",
+"   \"gain\": 0,",
+"   \"juste\": null,",
+"   \"vitesse\": 0,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  }",
+" ],",
+" \"questions\": [",
+"  {",
+"   \"numero\": 1,",
+"   \"texte\": \"Question 1 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Charlie <i>\"",
+"   ]",
+"  },",
+"  {",
+"   \"numero\": 2,",
+"   \"texte\": \"Question 2 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Bravo deux\"",
+"   ]",
+"  }",
+" ]",
+"}"
+]
+],
+[
+"GET /ecran/ après equipes",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · écrans</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"home\" >",
+"<main class=\"home list\">",
+"  <h1>Quiz en ligne</h1>",
+"  <ul><li><a href=\"/ecran/equipes\">Essai</a> <code>equipes</code> · 2 questions</li><li><a href=\"/ecran/solo\">Essai</a> <code>solo</code> · 2 questions</li></ul>",
+"  <h1>Parties terminées</h1>",
+"  <ul><li><a href=\"/ecran/resultats/equipes-<horodatage>\">equipes-<horodatage></a></li></ul>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"GET /ecran/resultats/equipes-<horodatage>",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "text/html; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"<!doctype html>",
+"<html lang=\"fr\">",
+"<head>",
+"<meta charset=\"utf-8\">",
+"<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">",
+"<meta name=\"robots\" content=\"noindex, nofollow\">",
+"<meta name=\"theme-color\" content=\"#12141A\">",
+"<title>Mon école · résultats</title>",
+"<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"/static/icone-180.png\">",
+"<link rel=\"apple-touch-icon\" href=\"/static/icone-180.png\">",
+"<link rel=\"stylesheet\" href=\"/static/theme.css?v=3\">",
+"<link rel=\"stylesheet\" href=\"/static/themes/exemple.css?v=1\">",
+"<link rel=\"stylesheet\" href=\"/static/quiz.css?v=12\">",
+"</head>",
+"<body class=\"results\" >",
+"<main class=\"results\">",
+"  <p><a href=\"/ecran/\">← Tous les quiz</a></p>",
+"  <h1>Essai</h1><p class=\"muted\">Partie du <date></p>",
+"  <h2>Classement</h2>",
+"  <table><tr><th>Rang</th><th>Équipe</th><th>Points</th><th>Bonnes réponses</th></tr><tr><td>1</td><td>Alpha</td><td>2450</td><td>2</td></tr><tr><td>2</td><td>Bravo deux</td><td>1200</td><td>1</td></tr><tr><td>2</td><td>Charlie &lt;i&gt;</td><td>1200</td><td>1</td></tr></table>",
+"  <h2>Question par question</h2>",
+"  <p class=\"muted\">En orange : moins de la moitié des équipes a trouvé, la notion mérite un rappel.</p>",
+"  <table><tr><th>N°</th><th>Question</th><th>Réponse</th><th>Justes</th><th>Équipes</th></tr><tr class=\"\"><td>1</td><td>Question 1 ?</td><td>A</td><td>2 / 3</td><td>Alpha, Charlie &lt;i&gt;</td></tr><tr class=\"\"><td>2</td><td>Question 2 ?</td><td>A</td><td>2 / 3</td><td>Alpha, Bravo deux</td></tr></table>",
+"</main>",
+"</body>",
+"</html>",
+""
+]
+}
+],
+[
+"POST /animer/equipes/action retirer c",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"classement\": [{\"nom\": \"Alpha\", \"score\": 2450, \"bonnes\": 2, \"serie\": 2, \"gain\": 1250, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 50, \"rang\": 1, \"points_question\": 1250, \"arrivee\": 1, \"rang_precedent\": 1}, {\"nom\": \"Bravo deux\", \"score\": 1200, \"bonnes\": 1, \"serie\": 1, \"gain\": 1200, \"juste\": true, \"vitesse\": 200, \"bonus_serie\": 0, \"rang\": 2, \"points_question\": 1200, \"arrivee\": 2, \"rang_precedent\": 2}], \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"GET /api/equipes/etat?j=<jeton9> retiré",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"phase\": \"fin\", \"total\": 2, \"duree\": 100000, \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"equipe\": null}"
+]
+}
+],
+[
+"POST /animer/equipes/action recommencer",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [{\"jeton\": \"<jeton7>\", \"nom\": \"Alpha\", \"arrivee\": 1}, {\"jeton\": \"<jeton8>\", \"nom\": \"Bravo deux\", \"arrivee\": 2}], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"POST /animer/equipes/action effacer",
+{
+"statut": 200,
+"entetes": {
+"server": "quiz ",
+"content-type": "application/json; charset=utf-8",
+"cache-control": "no-store",
+"content-security-policy": "default-src 'self'; img-src 'self' data:; frame-ancestors 'none'; base-uri 'none'"
+},
+"corps": [
+"{\"titre\": \"Essai\", \"sous_titre\": \"Sous-titre <b>\", \"phase\": \"accueil\", \"total\": 2, \"duree\": 100000, \"url\": \"quiz.exemple.fr/equipes\", \"solo\": false, \"bareme\": {\"base\": 1000, \"vitesse\": 200, \"serie\": 50, \"serie_max\": 150}, \"equipes\": [], \"fin_ms\": null, \"serveur_ms\": \"<t>\", \"url_qr\": \"https://quiz.exemple.fr/equipes\"}"
+]
+}
+],
+[
+"disque equipes effacé parties/equipes.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque equipes effacé parties/solo.json",
+[
+"{\"phase\": \"accueil\", \"index\": -1, \"deadline\": \"<t>\", \"teams\": {}, \"answers\": {}, \"times\": {}, \"archived\": false}"
+]
+],
+[
+"disque equipes effacé resultats/equipes-<horodatage>.json",
+[
+"{",
+" \"quiz\": \"equipes\",",
+" \"titre\": \"Essai\",",
+" \"date\": \"<horodatage>\",",
+" \"equipes\": 3,",
+" \"classement\": [",
+"  {",
+"   \"nom\": \"Alpha\",",
+"   \"score\": 2450,",
+"   \"bonnes\": 2,",
+"   \"serie\": 2,",
+"   \"gain\": 1250,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 50,",
+"   \"rang\": 1",
+"  },",
+"  {",
+"   \"nom\": \"Bravo deux\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 1,",
+"   \"gain\": 1200,",
+"   \"juste\": true,",
+"   \"vitesse\": 200,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  },",
+"  {",
+"   \"nom\": \"Charlie <i>\",",
+"   \"score\": 1200,",
+"   \"bonnes\": 1,",
+"   \"serie\": 0,",
+"   \"gain\": 0,",
+"   \"juste\": null,",
+"   \"vitesse\": 0,",
+"   \"bonus_serie\": 0,",
+"   \"rang\": 2",
+"  }",
+" ],",
+" \"questions\": [",
+"  {",
+"   \"numero\": 1,",
+"   \"texte\": \"Question 1 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Charlie <i>\"",
+"   ]",
+"  },",
+"  {",
+"   \"numero\": 2,",
+"   \"texte\": \"Question 2 ?\",",
+"   \"bonne\": \"A\",",
+"   \"justes\": [",
+"    \"Alpha\",",
+"    \"Bravo deux\"",
+"   ]",
+"  }",
+" ]",
+"}"
+]
+],
+[
+"journal d'erreur du serveur",
+[
+"quiz trop refusé : max_joueurs doit être un nombre entier de 1 à 500, pas 0",
+""
+]
+],
+[
+"commande --help",
+[
+0,
+[
+"usage: quiz.py [-h] [--quizzes QUIZZES] [--data DATA] {serve,check} ...",
+"",
+"Quiz : quiz en direct pour la salle de cours, un fichier JSON par quiz.",
+"",
+"positional arguments:",
+"  {serve,check}",
+"    check            vérifie les fichiers de quiz",
+"",
+"options:",
+"  -h, --help         show this help message and exit",
+"  --quizzes QUIZZES",
+"  --data DATA",
+""
+],
+[
+""
+]
+]
+],
+[
+"commande serve --help",
+[
+0,
+[
+"usage: quiz.py serve [-h] [--host HOST] [--port PORT]",
+"",
+"options:",
+"  -h, --help   show this help message and exit",
+"  --host HOST",
+"  --port PORT",
+""
+],
+[
+""
+]
+]
+],
+[
+"commande check --help",
+[
+0,
+[
+"usage: quiz.py check [-h]",
+"",
+"options:",
+"  -h, --help  show this help message and exit",
+""
+],
+[
+""
+]
+]
+],
+[
+"commande ",
+[
+2,
+[
+""
+],
+[
+"usage: quiz.py [-h] [--quizzes QUIZZES] [--data DATA] {serve,check} ...",
+"quiz.py: error: the following arguments are required: cmd",
+""
+]
+]
+],
+[
+"commande --quizzes <racine>/quizzes check",
+[
+1,
+[
+"KO  casse : question 1 : 2 à 4 choix",
+"ok  equipes · 2 questions",
+"    attention : jetons_par : la cagnotte a été retirée, le champ est ignoré",
+"ok  ferme · 3 questions",
+"ok  solo · 2 questions",
+"KO  trop : max_joueurs doit être un nombre entier de 1 à 500, pas 0",
+""
+],
+[
+""
+]
+]
+]
+]

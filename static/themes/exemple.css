@@ -1,0 +1,37 @@
+/* Thème de démonstration « sombre », à copier pour faire le vôtre.
+   1. Copiez ce fichier dans ce dossier sous un autre nom (lettres, chiffres, tirets), par ex. mon-theme.css.
+   2. Changez les couleurs ; chaque nom est expliqué dans ../theme.css, qui s'applique à tout ce que vous ne redéfinissez pas.
+   3. Dans quiz.toml, section [marque] : theme = "mon-theme" (ou "theme": "mon-theme" dans le fichier d'un quiz).
+   Ne redéfinissez que des variables. */
+:root {
+  /* fonds, surfaces et textes */
+  --fond: #12141A; --carte: #1D2029; --piste: #2B2F3B; --trait: #444A5A;
+  --encre: #F2F3F7; --sourd: #BFC4D1; --texte-cartes: #4A515E;
+  --texte-inverse: #12141A;   /* ici les réponses et les boutons sont clairs : leur texte est foncé */
+
+  /* couleur principale et accueil */
+  --principal: #B9C8FF; --fond-accueil: #12141A; --texte-accueil: #F2F3F7;
+  --accent: #FFB48A; --focus: #7FE0C0; --barre-navigateur: #12141A;
+
+  /* le QR code reste foncé sur clair */
+  --qr-encre: #12141A; --qr-fond: #FFFFFF;
+
+  /* les quatre réponses */
+  --A: #8FB4FF; --B: #6FD6B2; --C: #FFB08A; --D: #D9A6F5;
+
+  /* juste, faux, alertes */
+  --juste: #6FD6B2; --faux: #FF9C94; --attention: #FFB77A; --gris-barre: #8C95A8;
+  --alerte-fond: #4A3A0A; --alerte-texte: #FFE9A8;
+  --monte-fond: #12382C; --monte-texte: #9BE8CD;
+  --descend-fond: #43201E; --descend-texte: #FFBFB9;
+  --ligne-faible: #3B2620;
+
+  /* podium */
+  --bronze: #D8915C; --texte-bronze: #12141A;
+
+  /* ombres et voiles */
+  --ombre-couleur: rgba(0,0,0,.5);
+  --ombre-panneau: -1rem 0 4rem rgba(0,0,0,.5);
+  --ombre-commandes: 0 -2px 12px rgba(0,0,0,.45);
+  --voile: rgba(0,0,0,.7);
+}

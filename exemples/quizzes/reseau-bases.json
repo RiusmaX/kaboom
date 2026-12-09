@@ -1,0 +1,11 @@
+{"titre": "Les bases du réseau", "sous_titre": "Quiz d'exemple, chacun pour soi", "duree": 25, "solo": true,
+ "questions": [
+  {"q": "À quoi sert le DNS ?", "choix": ["À traduire un nom de domaine en adresse IP", "À chiffrer les disques", "À amplifier le signal Wi-Fi", "À compresser les images"], "bonne": "A", "explication": "Le DNS (Domain Name System) répond à la question : quelle adresse IP correspond à ce nom ?"},
+  {"q": "Combien de bits compte une adresse IPv4 ?", "choix": ["16", "32", "64", "128"], "bonne": "B", "explication": "Une adresse IPv4 tient sur 32 bits, écrits en quatre nombres de 0 à 255. IPv6 en utilise 128."},
+  {"q": "Laquelle de ces adresses est réservée aux réseaux privés ?", "choix": ["8.8.8.8", "192.168.1.20", "1.1.1.1"], "bonne": "B", "explication": "Les plages 10.0.0.0/8, 172.16.0.0/12 et 192.168.0.0/16 sont réservées aux réseaux privés."},
+  {"q": "Quel est le port par défaut de HTTPS ?", "choix": ["21", "25", "80", "443"], "bonne": "D", "explication": "HTTPS écoute par défaut sur le port 443, HTTP sur le port 80."},
+  {"q": "TCP garantit la remise des données dans l'ordre, contrairement à UDP.", "choix": ["Vrai", "Faux"], "bonne": "A", "explication": "TCP numérote, accuse réception et retransmet. UDP envoie sans ces garanties, avec moins de délai."},
+  {"q": "Quel service attribue automatiquement une adresse IP à un appareil qui rejoint le réseau ?", "choix": ["DHCP", "FTP", "SMTP", "NTP"], "bonne": "A", "explication": "Le serveur DHCP prête une adresse, et indique aussi la passerelle et les serveurs DNS."},
+  {"q": "Quel équipement relie un réseau local à d'autres réseaux ?", "choix": ["Un commutateur", "Un routeur", "Un écran", "Un onduleur"], "bonne": "B", "explication": "Le routeur achemine les paquets entre réseaux ; le commutateur relie les machines d'un même réseau local."},
+  {"q": "Que mesure la commande ping ?", "choix": ["Le débit maximal de la ligne", "Le temps d'un aller-retour jusqu'à une machine", "L'espace libre sur un serveur"], "bonne": "B", "explication": "ping envoie une petite requête et chronomètre la réponse. Une absence de réponse peut aussi venir d'un pare-feu."}
+ ]}

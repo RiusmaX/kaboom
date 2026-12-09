@@ -1,0 +1,11 @@
+{"titre": "Culture numérique", "sous_titre": "Quiz d'exemple, en équipes", "duree": 30, "solo": false,
+ "questions": [
+  {"q": "Que désigne le sigle URL ?", "choix": ["Un type de câble réseau", "L'adresse d'une ressource sur le web", "Un format d'image", "Un logiciel antivirus"], "bonne": "B", "explication": "URL signifie Uniform Resource Locator : l'adresse qui permet de retrouver une page, une image ou un fichier."},
+  {"q": "Le web et Internet désignent exactement la même chose.", "choix": ["Vrai", "Faux"], "bonne": "B", "explication": "Internet est le réseau ; le web est l'un des services qui l'utilisent, comme le courrier électronique."},
+  {"q": "Combien de valeurs différentes un octet peut-il représenter ?", "choix": ["8", "128", "256", "1 024"], "bonne": "C", "explication": "Un octet compte 8 bits, soit 2 puissance 8 = 256 valeurs, de 0 à 255."},
+  {"q": "Lequel de ces formats d'image est vectoriel ?", "choix": ["JPEG", "PNG", "SVG", "GIF"], "bonne": "C", "explication": "Un SVG décrit des formes : il reste net à toutes les tailles. Les trois autres décrivent des pixels."},
+  {"q": "Qu'est-ce que l'hameçonnage ?", "choix": ["Un message trompeur pour obtenir des informations ou un paiement", "Une panne de disque dur", "Une sauvegarde automatique"], "bonne": "A", "explication": "Le message imite un expéditeur de confiance. Au moindre doute, on ne clique pas et on vérifie par un autre moyen."},
+  {"q": "Quelle pratique protège le mieux ses comptes ?", "choix": ["Le même mot de passe long partout", "Un mot de passe différent par compte et une double authentification", "Changer une lettre d'un compte à l'autre"], "bonne": "B", "explication": "Avec des mots de passe différents, une fuite ne touche qu'un compte ; la double authentification ajoute une seconde barrière."},
+  {"q": "La navigation privée rend anonyme auprès des sites visités.", "choix": ["Vrai", "Faux"], "bonne": "B", "explication": "Elle évite surtout de garder l'historique et les témoins sur l'appareil. Les sites voient toujours l'adresse IP."},
+  {"q": "Qu'est-ce qu'un logiciel libre garantit ?", "choix": ["Qu'il est toujours gratuit", "Le droit de l'utiliser, l'étudier, le modifier et le redistribuer", "Qu'il ne contient aucune faille"], "bonne": "B", "explication": "Le mot libre parle de libertés, pas de prix ni d'absence de défauts."}
+ ]}

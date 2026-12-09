@@ -1,0 +1,9 @@
+{"titre": "Banc d'essai : informatique générale", "sous_titre": "Quiz de test, inventé pour le banc de charge", "duree": 20, "solo": true,
+ "questions": [
+  {"q": "Que signifie l'acronyme RAM ?", "choix": ["Read Any Memory", "Random Access Memory", "Rapid Application Module", "Remote Access Machine"], "bonne": "B", "explication": "La mémoire vive (Random Access Memory) garde les données en cours d'utilisation."},
+  {"q": "Un octet contient 8 bits.", "choix": ["Vrai", "Faux"], "bonne": "A", "explication": "Un octet regroupe huit bits."},
+  {"q": "Un poste démarre très lentement depuis une semaine, sans aucune installation récente : quelle est la toute première vérification utile à faire ?", "choix": ["Réinstaller entièrement le système d'exploitation", "Changer la souris et le clavier", "Regarder les programmes lancés au démarrage et l'état de santé du disque de stockage", "Acheter davantage de mémoire vive sans autre analyse"], "bonne": "C", "explication": "On diagnostique avant de changer quoi que ce soit : programmes au démarrage, puis état du disque. Réinstaller ou acheter du matériel vient bien après, et seulement si l'analyse le justifie."},
+  {"q": "Quel protocole sert à récupérer une page web de façon chiffrée ?", "choix": ["FTP", "SMTP", "SSH", "HTTPS"], "bonne": "D", "explication": "HTTPS est HTTP dans un tunnel chiffré."},
+  {"q": "Quelle commande affiche le contenu d'un dossier sous Linux ?", "choix": ["ls", "cd", "rm"], "bonne": "A", "explication": "ls liste les fichiers ; cd change de dossier ; rm supprime."},
+  {"q": "Le Wi-Fi 6 est plus ancien que le Wi-Fi 4.", "choix": ["Vrai", "Faux"], "bonne": "B", "explication": "Le Wi-Fi 4 (802.11n) date de 2009, le Wi-Fi 6 de 2019."}
+ ]}

@@ -1,0 +1,53 @@
+# Kaboom : service systemd d'exemple, pour un petit serveur Debian ou Ubuntu (Python 3.11 ou plus).
+# Suppose le code dans /opt/kaboom et un utilisateur sans connexion qui n'écrit que dans le dossier des données :
+#   sudo useradd --system --home-dir /opt/kaboom --shell /usr/sbin/nologin kaboom
+#   sudo install -d -o kaboom -g kaboom -m 700 /opt/kaboom/data
+#   sudo cp /opt/kaboom/deploy/quiz.service.exemple /etc/systemd/system/kaboom.service
+#   sudo systemctl daemon-reload && sudo systemctl enable --now kaboom
+# Les quiz se posent dans /opt/kaboom/quizzes, lisibles par tous.
+#
+# Écran formateur protégé par mot de passe (mode "motdepasse", le défaut). Lancé en service, il n'est pas affiché :
+#   sudo cat /opt/kaboom/data/motdepasse-initial.txt     (effacé à la première connexion)
+# Pour le changer :
+#   sudo -u kaboom python3 /opt/kaboom/app/quiz.py --data /opt/kaboom/data motdepasse
+[Unit]
+Description=Kaboom, quiz en direct
+After=network.target
+
+[Service]
+Type=simple
+User=kaboom
+Group=kaboom
+ExecStart=/usr/bin/python3 -I /opt/kaboom/app/quiz.py --quizzes /opt/kaboom/quizzes --data /opt/kaboom/data serve --host 127.0.0.1 --port 3481
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+# Durcissement : le service n'écrit que dans /opt/kaboom/data
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/kaboom/data
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+ProtectProc=invisible
+CapabilityBoundingSet=
+UMask=0077
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="">
+<title>Cartes réponse</title>
+<link rel="icon" type="image/svg+xml" href="/static/icone.svg">
+<link rel="stylesheet" href="/static/theme.css?v=3">
+<link rel="stylesheet" href="/cartes/theme.css">
+<style>
+  /* Cartes A, B, C, D, plan B du quiz en direct : mêmes couleurs et symboles que les tuiles
+     projetées. Aucune donnée envoyée, aucun cookie : une fois chargée, la page marche sans réseau. */
+  * { box-sizing: border-box; margin: 0; -webkit-tap-highlight-color: transparent; }
+  html, body { height: 100%; background: var(--fond); font-family: var(--police-texte); color: var(--encre); }
+  main { min-height: 100%; display: flex; flex-direction: column; padding: 16px; gap: 12px; }
+  h1 { font-size: 18px; font-weight: 600; }
+  p { font-size: 14px; line-height: 1.4; color: var(--texte-cartes); }
+  .grid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; min-height: 60vh; }
+  button { border: 0; border-radius: calc(18px * var(--arrondi)); color: var(--texte-inverse); font: inherit; font-size: 64px; font-weight: 700;
+           display: flex; align-items: center; justify-content: center; gap: 14px; cursor: pointer; }
+  .A { background: var(--A); } .B { background: var(--B); } .C { background: var(--C); } .D { background: var(--D); }
+  .sym { width: .55em; height: .55em; background: var(--texte-inverse); display: inline-block; }
+  .A .sym { border-radius: var(--forme-A-arrondi); clip-path: var(--forme-A-decoupe); }
+  .B .sym { border-radius: var(--forme-B-arrondi); clip-path: var(--forme-B-decoupe); }
+  .C .sym { border-radius: var(--forme-C-arrondi); clip-path: var(--forme-C-decoupe); }
+  .D .sym { border-radius: var(--forme-D-arrondi); clip-path: var(--forme-D-decoupe); }
+  #full { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; gap: 4vw;
+          color: var(--texte-inverse); font-size: 45vmin; font-weight: 700; }
+  #full.on { display: flex; }
+  #full .sym { width: 30vmin; height: 30vmin; }
+  #full small { position: absolute; bottom: 24px; font-size: 16px; font-weight: 400; opacity: .8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Cartes réponse</h1>
+  <p>Mettez-vous d'accord dans la salle, touchez votre réponse, puis levez le téléphone au signal.</p>
+  <div class="grid">
+    <button class="A" data-l="A"><span>A</span><span class="sym"></span></button>
+    <button class="B" data-l="B"><span>B</span><span class="sym"></span></button>
+    <button class="C" data-l="C"><span>C</span><span class="sym"></span></button>
+    <button class="D" data-l="D"><span>D</span><span class="sym"></span></button>
+  </div>
+</main>
+<div id="full" role="button" aria-label="Revenir au choix"><span id="letter"></span><span class="sym"></span><small>Touchez l'écran pour changer de réponse</small></div>
+<script>
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue("--barre-navigateur").trim();
+  const full = document.getElementById("full");
+  document.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    const l = b.dataset.l;
+    full.className = "on " + l;
+    document.getElementById("letter").textContent = l;
+  }));
+  full.addEventListener("click", () => { full.className = ""; });
+</script>
+</body>
+</html>

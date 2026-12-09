@@ -1,0 +1,37 @@
+# Réglages de Kaboom. Copier ce fichier en quiz.toml à côté du dossier app/, ou le désigner :
+#   python3 app/quiz.py --config /chemin/quiz.toml serve
+# Tout est facultatif : une ligne en commentaire garde la valeur par défaut.
+
+# Adresse vue par les joueurs (QR code, lien affiché, contrôle des envois). Sans chemin.
+# Par défaut : celle que le navigateur a utilisée.
+# adresse_publique = "https://quiz.exemple.fr"
+
+# Dossiers. Un chemin relatif part du dossier de ce fichier. Par défaut : quizzes et data à côté de app/.
+# Les options --quizzes et --data de la ligne de commande priment.
+# dossier_quiz = "quizzes"
+# dossier_donnees = "data"
+
+# Protection de l'écran formateur (/ecran).
+# "motdepasse" (défaut) : au premier lancement, un mot de passe est tiré et affiché une fois dans le terminal ; seule son
+#   empreinte est gardée dans le dossier des données. Pour le changer : python3 app/quiz.py motdepasse
+#   Lancé sans terminal (service), il n'est pas affiché mais écrit dans motdepasse-initial.txt, dans le dossier des
+#   données, et ce fichier est effacé à la première connexion.
+#   Sans HTTPS (réseau local), le mot de passe circule en clair sur le réseau : en ligne, mettre l'application derrière
+#   un serveur HTTPS.
+#   Limite d'essais : si ce serveur est sur la même machine (connexion en 127.0.0.1 ou ::1), l'adresse du visiteur est
+#   lue à la fin de son en-tête X-Forwarded-For. Il doit donc l'ajouter (Caddy le fait seul ; nginx : proxy_set_header
+#   X-Forwarded-For $proxy_add_x_forwarded_for), sinon le visiteur l'écrit lui-même et échappe à la limite.
+#   Avec un serveur sur une autre machine, l'en-tête est ignoré : la limite est commune à tous les visiteurs.
+# "proxy" : seulement derrière un serveur mandataire (Caddy…) qui demande lui-même le mot de passe, pose l'en-tête
+#   X-Quiz-Admin et retire celui qui viendrait du navigateur. Sans lui, n'importe qui peut envoyer l'en-tête.
+# protection = "motdepasse"
+
+[marque]
+# nom = "Kaboom"
+# logo = "/static/mon-logo.png"   # fichier à poser dans static/ ; sans logo, le nom s'écrit en toutes lettres
+# icone = "/static/mon-icone.png"   # onglet du navigateur (.png, .svg ou .ico) ; fichier à poser dans static/
+# icone_telephone = "/static/mon-icone-180.png"   # écran d'accueil des téléphones (PNG 180 x 180) ;
+#   sans cette ligne : "icone" si c'est un PNG, sinon l'icône neutre
+# theme = "exemple"   # fichier static/themes/exemple.css ; sans cette ligne : le thème neutre de static/theme.css
+#   Un quiz peut avoir le sien avec "theme": "nom" dans son fichier ("" : le thème neutre).
+# mention = "proposé par Sergent.dev"   # ligne sous la saisie du code ; "" pour l'enlever

@@ -1,0 +1,5 @@
+{"titre": "Essai d'installation", "sous_titre": "Deux questions pour vérifier que tout marche", "duree": 20, "solo": true,
+ "questions": [
+  {"q": "Voyez-vous cette question sur votre téléphone ?", "choix": ["Oui", "Non"], "bonne": "A", "explication": "Si le téléphone l'affiche et que votre réponse arrive à l'écran, l'installation fonctionne."},
+  {"q": "Combien font 3 + 4 ?", "choix": ["6", "7", "8"], "bonne": "B", "explication": "3 + 4 = 7. L'écran doit maintenant montrer la révélation, puis le podium."}
+ ]}

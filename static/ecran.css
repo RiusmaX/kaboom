@@ -1,0 +1,211 @@
+/* Écran projeté (16:9), d'après les maquettes validées le 08/12/2026
+   (runs/2026-12-01-quiz-stabilisation/maquettes-B : decisions.md, outils/ecran.css). Chargé après quiz.css. */
+html, body { background: var(--fond); color: var(--encre); }
+.sym { display: inline-block; width: .7em; height: .7em; background: currentColor; flex: none; border-radius: 0; clip-path: none; }
+.sym[data-l="A"] { border-radius: var(--forme-A-arrondi); clip-path: var(--forme-A-decoupe); }
+.sym[data-l="B"] { border-radius: var(--forme-B-arrondi); clip-path: var(--forme-B-decoupe); }
+.sym[data-l="C"] { border-radius: var(--forme-C-arrondi); clip-path: var(--forme-C-decoupe); }
+.sym[data-l="D"] { border-radius: var(--forme-D-arrondi); clip-path: var(--forme-D-decoupe); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+html { font-size: min(1vh, 0.5625vw); }
+/* Centrage par marges automatiques, pas par grille : un body en grille centrée décalait la scène
+   (relevé du 08/12 : .ecran à x=36, y=-318 en 1280×720). */
+body { height: 100vh; overflow: hidden; position: relative; font-size: 2.8rem; }
+.ecran { position: absolute; inset: 0; margin: auto; width: 177.77rem; height: 100rem; padding: 4rem 5rem; display: grid; grid-template-rows: 3.6rem minmax(0, 1fr); gap: 2.4rem; }
+.barre { display: flex; justify-content: space-between; align-items: center; gap: 3rem; font-size: 2.6rem; line-height: 3.6rem; color: var(--sourd); white-space: nowrap; min-width: 0; }
+.barre .titre { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.barre .titre strong { color: var(--encre); }
+.barre .droite { display: flex; align-items: center; gap: 2rem; font-weight: 600; }
+.reseau { display: inline-flex; align-items: center; gap: 1rem; padding: 0 1.6rem; border-radius: var(--arrondi-pastille); background: var(--alerte-fond); color: var(--alerte-texte); font-weight: 600; }
+.reseau::before { content: ""; width: 1.4rem; height: 1.4rem; border-radius: 50%; border: calc(.35rem * var(--contour)) solid currentColor; border-right-color: transparent; animation: tourne 1s linear infinite; }
+@keyframes tourne { to { transform: rotate(360deg); } }
+h1 { font-weight: 700; letter-spacing: -.01em; line-height: 1.15; }
+
+/* ------------------------------------------------------------ accueil */
+.accueil { display: grid; grid-template-columns: 60rem minmax(0, 1fr); gap: 6rem; min-height: 0; }
+.accueil .gauche { display: flex; flex-direction: column; gap: 2.4rem; min-height: 0; }
+.qr { width: 60rem; height: 60rem; background: var(--qr-fond); border-radius: calc(2.4rem * var(--arrondi)); padding: .8rem; }
+.qr svg { width: 100%; height: 100%; display: block; fill: var(--qr-encre); }
+.regles { list-style: none; display: flex; flex-direction: column; gap: 1rem; font-size: 2.6rem; line-height: 1.3; color: var(--sourd); }
+.regles b { color: var(--attention); font-weight: 700; }
+.accueil .droite { display: grid; grid-template-rows: auto auto auto minmax(0, 1fr); gap: 2rem; min-height: 0; min-width: 0; }
+.accueil h1 { font-size: 6.4rem; }
+.url { font-family: var(--police-chiffres); font-weight: 600; font-size: 5rem; line-height: 1.2; white-space: nowrap; }
+.compteur { display: flex; align-items: center; gap: 2.4rem; }
+.compteur strong { font-size: 12rem; line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; }
+.compteur span { font-size: 3.6rem; color: var(--sourd); line-height: 1.2; }
+.demarrer { margin-left: auto; border: 0; border-radius: calc(1.6rem * var(--arrondi)); padding: 2rem 3.6rem; background: var(--accent); color: var(--texte-inverse); font-size: 3.4rem; font-weight: 700; cursor: pointer; box-shadow: var(--ombre-bouton); white-space: nowrap; }
+.noms { display: flex; flex-wrap: wrap; align-content: flex-start; gap: 1.2rem; overflow: hidden; min-height: 0; }
+.noms .nom { display: inline-flex; align-items: center; border-radius: var(--arrondi-pastille); background: var(--principal); color: var(--texte-inverse); font-weight: 600; white-space: nowrap; line-height: 1.2; }
+.noms.t1 .nom { font-size: 4.4rem; padding: 1rem 2.6rem; }
+.noms.t2 .nom { font-size: 3.4rem; padding: .8rem 2.2rem; }
+.noms.t3 .nom { font-size: 2.8rem; padding: .7rem 1.8rem; }
+.noms .nom.autres { background: transparent; color: var(--encre); box-shadow: inset 0 0 0 calc(.3rem * var(--contour)) var(--principal); }
+.noms .nom.nouveau { animation: pop .35s cubic-bezier(.2,.9,.3,1.3) both; }
+@keyframes pop { from { transform: scale(.4); opacity: 0; } to { transform: none; opacity: 1; } }
+.vide { font-size: 3.4rem; color: var(--sourd); }
+
+
+/* ------------------------------------------------------------ question */
+.question { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; gap: 2.8rem; min-height: 0; }
+.entete { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; gap: 4rem; align-items: center; }
+.entete h1 { overflow: hidden; padding-bottom: .15em; }
+/* Paliers du titre : 2 lignes à 6 rem, 3 à 5 rem, 4 à 4,2 rem, 5 à 3,6 rem, 6 de 3,4 à 3 rem (réduction continue par --fs).
+   Au-delà du plancher, .libre lève la hauteur maximale : le titre n'est jamais rogné, les cases cèdent de la place. */
+.question h1.t1 { font-size: 6rem; max-height: 14.8rem; } .question h1.t2 { font-size: 5rem; max-height: 18.2rem; }
+.question h1.t3 { font-size: 4.2rem; max-height: 20.2rem; } .question h1.t4 { font-size: 3.6rem; max-height: 21.6rem; }
+.question h1.t5 { font-size: var(--fs, 3.4rem); max-height: 22.4rem; } .question h1.libre { max-height: none; }
+.chrono { --p: 1; width: 17rem; height: 17rem; border-radius: 50%; display: grid; place-items: center; position: relative;
+  background: conic-gradient(var(--principal) calc(var(--p) * 360deg), var(--piste) 0); }
+.chrono::before { content: ""; position: absolute; inset: 1.6rem; border-radius: 50%; background: var(--fond); }
+.chrono span { position: relative; font-family: var(--police-chiffres); font-size: 7.4rem; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.chrono.tard { background: conic-gradient(var(--attention) calc(var(--p) * 360deg), var(--piste) 0); }
+.chrono.tard span { color: var(--attention); }
+.tuiles { display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); gap: 2rem; min-height: 0; }
+.tuile { color: var(--texte-inverse); border-radius: calc(2rem * var(--arrondi)); padding: 2.4rem 3.2rem; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 3rem; min-height: 0; overflow: hidden; }
+.tuile .lettre { display: flex; align-items: center; gap: 1.6rem; font-size: 7rem; font-weight: 700; line-height: 1; }
+.tuile .txt { font-size: 3.8rem; line-height: 1.25; font-weight: 500; }
+.tuiles.t2 .txt { font-size: 3.2rem; } .tuiles.t3 .txt { font-size: 2.8rem; } .tuiles.t4 .txt { font-size: 2.4rem; }
+.repondu { display: grid; gap: 1.4rem; }
+.repondu .ligne { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 3rem; align-items: center; }
+.repondu p { font-size: 3.6rem; line-height: 1.2; white-space: nowrap; color: var(--sourd); }
+.repondu p strong { color: var(--encre); font-size: 4.8rem; font-variant-numeric: tabular-nums; }
+.jauge { height: 2.4rem; border-radius: var(--arrondi-pastille); background: var(--piste); overflow: hidden; }
+.jauge i { display: block; width: 0; height: 100%; background: var(--principal); border-radius: var(--arrondi-pastille); transition: width .4s ease-out; }
+.qui-repond { display: flex; flex-wrap: wrap; gap: 1rem; max-height: 13rem; overflow: hidden; }
+.qui-repond span { font-size: 2.4rem; line-height: 1.2; font-weight: 600; padding: .5rem 1.6rem; border-radius: var(--arrondi-pastille); box-shadow: inset 0 0 0 calc(.25rem * var(--contour)) var(--trait); color: var(--sourd); white-space: nowrap; }
+.qui-repond span.fait { background: var(--principal); color: var(--texte-inverse); box-shadow: none; }
+.qui-repond span.fait::before { content: "✓ "; }
+
+/* ------------------------------------------------------------ révélation */
+.revel { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 2.4rem; min-height: 0; }
+/* À la révélation, la question n'est qu'un rappel : les réponses et le résultat sont le sujet. Deux lignes au plus,
+   coupées par des points de suspension visibles plutôt qu'une troisième ligne rognée à mi-hauteur. */
+.revel h1 { font-size: 3.4rem; font-weight: 600; line-height: 1.3; color: var(--sourd); overflow: hidden;
+  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; }
+.corps { display: grid; grid-template-columns: minmax(0, 1fr) 66rem; gap: 3.6rem; min-height: 0; }
+.gauche-r { display: grid; grid-template-rows: auto auto minmax(0, 1fr); gap: 1.6rem; min-height: 0; }
+.reponses { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
+.rep { display: grid; grid-template-columns: 8rem minmax(0, 1fr) 5rem 11rem; gap: 2.4rem; align-items: center; background: var(--carte); border-radius: calc(1.8rem * var(--arrondi)); padding: 1.2rem 2.4rem 1.2rem 1.2rem; }
+.rep .badge { width: 8rem; height: 8rem; border-radius: calc(1.4rem * var(--arrondi)); color: var(--texte-inverse); display: flex; align-items: center; justify-content: center; gap: .8rem; font-size: 4.6rem; font-weight: 700; }
+.rep .milieu { display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.rep .txt { font-size: 3.2rem; line-height: 1.2; font-weight: 500; }
+.reponses.long .rep .txt { font-size: 2.8rem; } .reponses.serre .rep .txt { font-size: 2.5rem; }
+.reponses.serre .rep { padding-block: .8rem; }
+.rep .piste { height: 1.8rem; border-radius: var(--arrondi-pastille); background: var(--piste); overflow: hidden; }
+.rep .piste i { display: block; height: 100%; width: calc(var(--v) * 100%); background: var(--gris-barre); border-radius: var(--arrondi-pastille); transform-origin: left; animation: pousse .6s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes pousse { from { transform: scaleX(0); } }
+.rep .marque { font-size: 5rem; font-weight: 700; text-align: center; }
+.rep .nb { display: flex; flex-direction: column; align-items: flex-end; gap: 1rem; line-height: 1.2; }
+.rep .nb strong { font-size: 4.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.rep .nb span { font-size: 2.6rem; color: var(--sourd); font-variant-numeric: tabular-nums; }
+.rep.bonne.A { background: var(--A); } .rep.bonne.B { background: var(--B); } .rep.bonne.C { background: var(--C); } .rep.bonne.D { background: var(--D); }
+.rep.bonne { color: var(--texte-inverse); box-shadow: 0 0 0 .6rem var(--principal); animation: allume .45s ease-out both; }
+.rep.bonne .badge { background: var(--carte); color: var(--encre); }
+.rep.bonne .piste { background: var(--voile-clair); }
+.rep.bonne .piste i { background: var(--texte-inverse); }
+.rep.bonne .nb span { color: var(--texte-inverse); }
+@keyframes allume { from { box-shadow: 0 0 0 0 var(--principal); } }
+.rep .qui { display: flex; flex-wrap: wrap; gap: .8rem; }
+.rep .qui span { font-size: 2.4rem; line-height: 1.2; font-weight: 600; padding: .3rem 1.4rem; border-radius: var(--arrondi-pastille); background: var(--piste); color: var(--encre); white-space: nowrap; animation: apparait .3s ease-out .35s both; }
+.rep.bonne .qui span { background: var(--carte); }
+@keyframes apparait { from { opacity: 0; } }
+.sans { font-size: 2.6rem; color: var(--sourd); padding-left: 1.6rem; }
+.explication { background: var(--carte); border-radius: calc(1.8rem * var(--arrondi)); border-left: calc(1rem * var(--contour)) solid var(--juste); padding: 2rem 3rem; overflow: hidden; min-height: 0; line-height: 1.4; }
+.explication.t1 { font-size: 3rem; } .explication.t2 { font-size: 2.8rem; } .explication.t3 { font-size: 2.5rem; } .explication.t4 { font-size: 2.2rem; }
+.explication.t4 { padding-block: 1.2rem; }  /* dernier palier : 3 lignes de 459 caractères tiennent aussi à 1280 (relevé : 95/85 px avant) */
+.tableau { background: var(--carte); border-radius: calc(2rem * var(--arrondi)); padding: 3rem 3.2rem; display: flex; flex-direction: column; gap: 2rem; min-height: 0; overflow: hidden; }
+.trouve { font-size: 3.6rem; line-height: 1.1; color: var(--sourd); animation: apparait .3s ease-out .1s both; }
+.trouve strong { font-size: 9rem; color: var(--encre); font-variant-numeric: tabular-nums; margin-right: .2em; }
+.tableau h2 { font-size: 3.4rem; border-top: calc(.25rem * var(--contour)) solid var(--piste); padding-top: 2rem; }
+.top { list-style: none; display: flex; flex-direction: column; gap: 1.6rem; }
+.top li { display: grid; grid-template-columns: 4.6rem 8rem minmax(0, 1fr) auto; gap: 1.8rem; align-items: center; animation: glisse .35s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(.25s + var(--i) * .07s); }
+@keyframes glisse { from { opacity: 0; transform: translateX(4rem); } }
+.top .rang { font-family: var(--police-chiffres); font-size: 4rem; font-weight: 700; text-align: center; }
+.mvt { font-size: 2.4rem; font-weight: 700; text-align: center; border-radius: var(--arrondi-pastille); padding: .4rem 0; animation: pop .3s ease-out both; animation-delay: .8s; }
+.mvt.monte { background: var(--monte-fond); color: var(--monte-texte); } .mvt.descend { background: var(--descend-fond); color: var(--descend-texte); } .mvt.stable { background: var(--piste); color: var(--sourd); }
+.top .qui { display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
+.top .nom-t { font-size: 3.2rem; font-weight: 700; line-height: 1.1; overflow-wrap: anywhere; }
+.top .nom-t.long { font-size: 2.6rem; }
+.top .gain { font-size: 2.4rem; color: var(--sourd); white-space: nowrap; }
+.top .gain b { color: var(--juste); }
+.top .gain em { font-style: normal; color: var(--attention); font-weight: 600; }
+.top .score { font-size: 3.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* ------------------------------------------------------------ podium */
+.final { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 1.6rem; min-height: 0; }
+.final .titre-f { display: flex; align-items: baseline; gap: 3rem; }
+.final h1 { font-size: 6rem; }
+.final .sub { font-size: 3rem; color: var(--sourd); }
+.estrade { display: grid; grid-template-columns: repeat(3, 44rem); justify-content: center; align-items: end; gap: 3rem; min-height: 0; }
+.marche { display: flex; flex-direction: column; align-items: center; gap: 1.6rem; animation: monte .6s cubic-bezier(.2,.7,.2,1) both; }
+.marche.p3 { animation-delay: .2s; } .marche.p2 { animation-delay: 1s; } .marche.p1 { animation-delay: 1.8s; }
+@keyframes monte { from { opacity: 0; transform: translateY(8rem); } }
+.marche .qui { text-align: center; display: flex; flex-direction: column; gap: .6rem; width: 100%; }
+.marche .nom-p { font-size: 5.2rem; font-weight: 700; line-height: 1.1; overflow-wrap: anywhere; }
+.marche.p1 .nom-p { font-size: 6.8rem; }
+.marche .nom-p.long { font-size: 4rem; } .marche.p1 .nom-p.long { font-size: 5rem; }
+.marche .pts { font-size: 4rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+.marche .det { font-size: 2.6rem; color: var(--sourd); }
+.marche .bloc { width: 100%; border-radius: calc(2rem * var(--arrondi)) calc(2rem * var(--arrondi)) 0 0; display: flex; justify-content: center; padding-top: 2.4rem; font-family: var(--police-chiffres); font-size: 10rem; font-weight: 700; line-height: 1; color: var(--texte-inverse); }
+.marche.p1 .bloc { height: 44rem; background: var(--or); color: var(--texte-or); }
+.marche.p2 .bloc { height: 33rem; background: var(--argent); color: var(--texte-argent); }
+.marche.p3 .bloc { height: 25rem; background: var(--bronze); color: var(--texte-bronze); }
+.marche.vide { visibility: hidden; }
+#confettis { position: fixed; inset: 0; pointer-events: none; }
+
+/* ------------------------------------------------------------ classement complet */
+.complet { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 2.4rem; min-height: 0; }
+.complet .tete { display: flex; justify-content: space-between; align-items: center; gap: 3rem; }
+.complet h1 { font-size: 5rem; line-height: 6rem; }
+.pages { display: flex; align-items: center; gap: 2rem; font-size: 2.8rem; color: var(--sourd); white-space: nowrap; }
+.pages .minuterie { width: 14rem; height: 1.2rem; border-radius: var(--arrondi-pastille); background: var(--piste); overflow: hidden; }
+.pages .minuterie i { display: block; height: 100%; background: var(--principal); transform-origin: left; animation: minuterie 8s linear infinite; }
+@keyframes minuterie { from { transform: scaleX(0); } }
+.colonnes { display: grid; gap: 0 3rem; min-height: 0; justify-content: center; align-content: start; }
+.colonnes.c1 { grid-template-columns: 96rem; } .colonnes.c2 { grid-template-columns: repeat(2, 78rem); } .colonnes.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.col { list-style: none; display: flex; flex-direction: column; min-width: 0; }
+.col li { display: grid; grid-template-columns: 5.6rem minmax(0, 1fr) auto; gap: 1.6rem; align-items: center; height: 4.5rem; padding: 0 1.6rem; border-radius: calc(1rem * var(--arrondi)); font-size: 2.8rem; }
+.col li:nth-child(odd) { background: var(--carte); }
+.col .rg { font-family: var(--police-chiffres); font-weight: 700; text-align: right; }
+.col .nm { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.col .nm.long { font-size: 2.3rem; }
+.col .sc { font-weight: 700; font-variant-numeric: tabular-nums; text-align: right; }
+.col li.m1 .rg, .col li.m2 .rg, .col li.m3 .rg { border-radius: calc(.8rem * var(--arrondi)); text-align: center; }
+.col li.m1 .rg { background: var(--or); color: var(--texte-or); } .col li.m2 .rg { background: var(--argent); color: var(--texte-argent); } .col li.m3 .rg { background: var(--bronze); color: var(--texte-bronze); }
+.page-entre { animation: fondu .4s ease-out both; }
+@keyframes fondu { from { opacity: 0; } }
+
+/* ------------------------------------------------------------ ajouts propres à l'écran réel */
+/* La scène coupe ce qui la dépasse pendant une animation (marches du podium qui montent de 8 rem). */
+.ecran { overflow: hidden; }
+.demarrer[disabled] { opacity: .35; cursor: default; box-shadow: none; }
+.question.fermee .chrono { background: var(--piste); }
+.top .mvt-vide { display: block; }
+.repondu .clos { font-size: 3.2rem; color: var(--attention); font-weight: 700; white-space: nowrap; }
+.personne { font-size: 3.4rem; color: var(--sourd); align-self: center; text-align: center; }
+
+/* Commandes du formateur : discrètes, visibles au survol du bas de l'écran */
+#controls { position: fixed; left: 50%; bottom: 0; transform: translate(-50%, calc(100% - 6px)); display: flex; gap: 8px; padding: 10px; background: var(--carte); border-radius: calc(12px * var(--arrondi)) calc(12px * var(--arrondi)) 0 0; box-shadow: var(--ombre-commandes); transition: transform .2s; font-size: 16px; z-index: 10; }
+#controls:hover, #controls:focus-within { transform: translate(-50%, 0); }
+#controls button { border: 0; border-radius: calc(8px * var(--arrondi)); padding: 8px 14px; background: var(--fond); color: var(--encre); font-weight: 600; cursor: pointer; }
+#controls button[data-action="suivant"] { background: var(--principal); color: var(--texte-inverse); }
+#confetti { position: fixed; inset: 0; pointer-events: none; z-index: 20; }
+#avis { position: fixed; right: 2vw; bottom: 2vh; max-width: 40vw; z-index: 30; background: var(--principal); color: var(--texte-inverse); border-radius: calc(1.2vh * var(--arrondi)); padding: 1.2vh 1.6vh; font-size: 2vh; }
+
+/* ------------------------------------------------------------ panneau « Joueurs » (lot A) */
+#joueurs { position: fixed; inset: 0; z-index: 25; display: flex; padding: 4vh 4vw; background: var(--voile); font-size: 2.2vh; }  /* sous #avis */
+#joueurs .panel { flex: 1; display: flex; flex-direction: column; gap: 2vh; min-width: 0; min-height: 0; background: var(--fond); border-radius: calc(2vh * var(--arrondi)); padding: 3vh 2.4vw; }
+#joueurs .head { display: flex; align-items: baseline; gap: 1.6vw; }
+#joueurs h2 { font-size: 3.8vh; }
+#joueurs .count { color: var(--sourd); font-variant-numeric: tabular-nums; }
+#joueurs .close { margin-left: auto; align-self: center; border: 0; border-radius: calc(1.2vh * var(--arrondi)); padding: 1.2vh 2vw; background: var(--principal); color: var(--texte-inverse); font-weight: 600; cursor: pointer; }
+#joueurs input { width: 100%; border: calc(1.5px * var(--contour)) solid var(--trait); border-radius: calc(1.2vh * var(--arrondi)); padding: 1.4vh 1.6vh; font-size: 2.8vh; background: var(--carte); color: var(--encre); }
+#joueurs input:focus { outline: calc(2px * var(--contour)) solid var(--focus); border-color: transparent; }
+#joueurs ul { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(34vh, 1fr)); grid-auto-rows: max-content; align-content: start; gap: 1vh; padding: .4vh; }
+#joueurs li { display: flex; align-items: center; gap: 1vh; min-width: 0; background: var(--carte); border: calc(1.5px * var(--contour)) solid var(--trait); border-radius: calc(1.2vh * var(--arrondi)); padding: .4vh .6vh .4vh 1.4vh; }
+#joueurs .nom { flex: 1; min-width: 0; overflow-wrap: anywhere; line-height: 1.25; font-weight: 600; }
+#joueurs li button { flex: none; width: 5vh; height: 5vh; border: 0; border-radius: calc(.8vh * var(--arrondi)); background: var(--fond); color: var(--encre); font-size: 3vh; line-height: 1; cursor: pointer; }
+#joueurs li button:hover { background: var(--faux); color: var(--texte-inverse); }
+#joueurs button:focus-visible { outline: calc(3px * var(--contour)) solid var(--focus); outline-offset: 2px; }

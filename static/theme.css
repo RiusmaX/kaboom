@@ -1,0 +1,86 @@
+/* LE STYLE DE L'OUTIL TIENT DANS CE FICHIER : couleurs, formes, polices, arrondis, ombres, contours.
+   Ce qui est écrit ici est le thème neutre « Kaboom ».
+
+   Pour changer le style de toute l'installation : modifiez une ligne ci-dessous, ou (mieux) copiez
+   themes/exemple.css sous un autre nom dans themes/, gardez les lignes à changer, puis écrivez
+   dans quiz.toml, section [marque] : theme = "mon-nom". Un quiz peut avoir le sien : "theme": "mon-nom".
+   Après une modification, rechargez la page (un serveur web devant l'outil peut garder l'ancienne une heure). */
+
+/* Polices livrées avec l'outil. Pour une autre police : déposez le fichier dans static/fonts/ et déclarez-la ici. */
+@font-face { font-family: "Geist"; src: url("/static/fonts/geist.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("/static/fonts/geist-mono.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  /* ---- fonds et surfaces */
+  --fond: #F4F4F2;              /* changez cette ligne pour la couleur de fond des écrans de jeu */
+  --carte: #FFFFFF;             /* les encadrés posés sur ce fond */
+  --piste: #E2E4E9;             /* le fond des barres et des jauges vides */
+  --trait: #C9CCD3;             /* les bordures et les séparations */
+
+  /* ---- textes */
+  --encre: #15171C;             /* le texte principal */
+  --sourd: #434955;             /* le texte secondaire */
+  --texte-inverse: #FFFFFF;     /* le texte posé sur une couleur foncée (réponses, boutons) */
+  --texte-cartes: #4A515E;      /* la consigne de la page des cartes de secours */
+
+  /* ---- couleur principale et accueil */
+  --principal: #15171C;         /* boutons, pastilles des noms, chrono, en-têtes de tableau */
+  --fond-accueil: #15171C;      /* le fond de la page d'accueil, de connexion et de la liste des quiz */
+  --texte-accueil: #FFFFFF;     /* le texte sur ce fond */
+  --accent: #A8481B;            /* le gros bouton « Démarrer » */
+  --focus: #13725A;             /* le contour du champ ou du bouton choisi au clavier */
+  --barre-navigateur: #15171C;  /* la barre du navigateur sur téléphone : une couleur écrite, pas var(...) */
+
+  /* ---- QR code de l'écran d'accueil : toujours foncé sur clair, sinon des téléphones ne le lisent pas */
+  --qr-encre: var(--encre);     /* thème sombre : mettez ici une couleur foncée */
+  --qr-fond: var(--carte);      /* et ici une couleur claire */
+
+  /* ---- les quatre réponses : couleur, puis forme (rond, triangle, carré, losange) */
+  --A: #1F4FB5;                 /* changez ces quatre lignes pour les couleurs des réponses */
+  --B: #13725A;
+  --C: #A8481B;
+  --D: #7A2E9E;
+  --forme-A-arrondi: 50%;  --forme-A-decoupe: none;
+  --forme-B-arrondi: 0;    --forme-B-decoupe: polygon(50% 0, 100% 100%, 0 100%);
+  --forme-C-arrondi: 0;    --forme-C-decoupe: none;
+  --forme-D-arrondi: 0;    --forme-D-decoupe: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+
+  /* ---- juste, faux, alertes */
+  --juste: #13725A;             /* bonne réponse */
+  --faux: #B0261F;              /* mauvaise réponse */
+  --attention: #9C4310;         /* chrono presque fini, série en cours, règles mises en avant */
+  --alerte-fond: #FFF4D6;       /* pastille « reconnexion en cours » */
+  --alerte-texte: #6B4A00;
+  --monte-fond: #DDF1EA;        /* joueur qui monte au classement */
+  --monte-texte: #0F5C49;
+  --descend-fond: #F8E0DE;      /* joueur qui descend */
+  --descend-texte: #8E2620;
+  --ligne-faible: #FBE9E2;      /* bilan : question peu réussie */
+  --gris-barre: #767F8E;        /* barres des mauvaises réponses */
+
+  /* ---- podium */
+  --or: #F2B705;        --texte-or: #15171C;
+  --argent: #B4BDC9;    --texte-argent: #15171C;
+  --bronze: #9A5224;    --texte-bronze: #FFFFFF;
+
+  /* ---- confettis du podium */
+  --confetti-1: var(--A); --confetti-2: var(--B); --confetti-3: var(--C); --confetti-4: var(--D); --confetti-5: var(--or);
+
+  /* ---- polices */
+  --police-texte: "Geist", system-ui, sans-serif;               /* changez cette ligne pour la police des textes */
+  --police-chiffres: "Geist Mono", ui-monospace, monospace;     /* chrono, rangs, adresse à taper */
+
+  /* ---- arrondis et contours */
+  --arrondi: 1;                 /* 0 : coins droits ; 1 : normal ; 2 : deux fois plus ronds */
+  --arrondi-pastille: 999px;    /* les noms et les jauges ; 0 pour des rectangles */
+  --contour: 1;                 /* épaisseur des bordures : 1 normal ; 2 deux fois plus épais */
+
+  /* ---- ombres et voiles */
+  --ombre-couleur: rgba(21,23,28,.25);
+  --ombre-bouton: 0 .8rem 0 var(--ombre-couleur);
+  --ombre-panneau: -1rem 0 4rem rgba(21,23,28,.2);
+  --ombre-commandes: 0 -2px 12px rgba(21,23,28,.12);
+  --voile: rgba(21,23,28,.65);             /* assombrit l'écran derrière la liste des joueurs */
+  --voile-clair: rgba(255,255,255,.28);    /* barre vide dans la bonne réponse */
+  --reflet-medaille: rgba(255,255,255,.45);
+}

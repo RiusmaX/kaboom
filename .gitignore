@@ -1,0 +1,5 @@
+/data/
+/quizzes/
+/quiz.toml
+__pycache__/
+/static/qr/

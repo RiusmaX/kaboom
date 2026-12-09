@@ -1,0 +1,26 @@
+# Kaboom derrière Caddy : remplacer quiz.example.org par votre nom de domaine. HTTPS est obtenu automatiquement.
+quiz.example.org {
+	reverse_proxy 127.0.0.1:3481
+}
+
+# Variante "proxy", à la place du bloc ci-dessus, si c'est Caddy qui doit demander le mot de passe de l'écran formateur.
+# Poser aussi  protection = "proxy"  dans /opt/kaboom/quiz.toml, et garder l'application sur 127.0.0.1 : dans ce mode,
+# quiconque l'atteint sans passer par Caddy est pris pour le formateur.
+# basicauth est l'ancien nom de basic_auth : il vaut aussi pour le Caddy 2.6 des distributions.
+# L'empreinte ci-dessous est FAUSSE : la remplacer par la sortie de  caddy hash-password
+#
+# quiz.example.org {
+# 	# l'en-tête d'administration ne vient que de Caddy, jamais du navigateur
+# 	request_header -X-Quiz-Admin
+# 	handle /ecran* {
+# 		basicauth {
+# 			formateur EMPREINTE-FACTICE-A-REMPLACER
+# 		}
+# 		reverse_proxy 127.0.0.1:3481 {
+# 			header_up X-Quiz-Admin {http.auth.user.id}
+# 		}
+# 	}
+# 	handle {
+# 		reverse_proxy 127.0.0.1:3481
+# 	}
+# }

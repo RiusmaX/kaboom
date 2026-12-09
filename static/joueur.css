@@ -1,0 +1,123 @@
+/* Téléphone d'un joueur (maquettes validées le 08/12/2026). Référence 390×844 ; la page fait exactement la
+   hauteur visible : jamais de défilement, sauf dans l'encart d'explication quand elle est très longue. */
+body.player {
+  min-height: 0;
+}
+.sym[data-l="A"] { border-radius: var(--forme-A-arrondi); clip-path: var(--forme-A-decoupe); }
+.sym[data-l="B"] { border-radius: var(--forme-B-arrondi); clip-path: var(--forme-B-decoupe); }
+.sym[data-l="C"] { border-radius: var(--forme-C-arrondi); clip-path: var(--forme-C-decoupe); }
+.sym[data-l="D"] { border-radius: var(--forme-D-arrondi); clip-path: var(--forme-D-decoupe); }
+html, body.player { height: 100%; min-height: 0; overflow: hidden; }
+body.player { font-size: 16px; -webkit-tap-highlight-color: transparent; }
+.tel { height: 100vh; height: 100dvh; display: grid; grid-template-rows: 52px minmax(0, 1fr); padding: 0 16px max(16px, env(safe-area-inset-bottom)); overflow: hidden; }
+.tel > header { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-width: 0; font-size: 14px; color: var(--sourd); }
+.tel > header strong { color: var(--encre); font-size: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.tel > header .etape { white-space: nowrap; flex: none; }
+.reco { display: inline-flex; align-items: center; gap: 8px; flex: none; padding: 5px 12px; border-radius: var(--arrondi-pastille); background: var(--alerte-fond); color: var(--alerte-texte); font-size: 13px; font-weight: 600; white-space: nowrap; }
+.reco::before { content: ""; width: 10px; height: 10px; border-radius: 50%; border: calc(2px * var(--contour)) solid currentColor; border-right-color: transparent; animation: tourne 1s linear infinite; }
+@keyframes tourne { to { transform: rotate(360deg); } }
+.tel > main { min-height: 0; display: flex; flex-direction: column; gap: 14px; }
+
+/* rejoindre : carte dans le tiers haut, pour rester visible au-dessus du clavier */
+.carte { background: var(--carte); border-radius: calc(16px * var(--arrondi)); padding: 22px 20px; display: flex; flex-direction: column; gap: 12px; margin-top: 6vh; }
+.carte h1 { font-size: 22px; line-height: 1.2; }
+.carte p { color: var(--sourd); line-height: 1.45; }
+.carte label { font-weight: 600; }
+.carte input { height: 56px; border: calc(2px * var(--contour)) solid var(--trait); border-radius: calc(12px * var(--arrondi)); padding: 0 14px; font-size: 20px; background: var(--carte); }
+.carte input:focus { outline: calc(3px * var(--contour)) solid var(--focus); outline-offset: 1px; }
+.carte .aide { font-size: 13px; color: var(--sourd); }
+.gros-bouton { height: 56px; border: 0; border-radius: calc(12px * var(--arrondi)); background: var(--principal); color: var(--texte-inverse); font-size: 18px; font-weight: 700; }
+
+/* attente */
+.attente { justify-content: center; text-align: center; align-items: center; }
+.attente .ok { font-size: 26px; font-weight: 700; }
+.attente .moi { display: inline-block; max-width: 100%; background: var(--principal); color: var(--texte-inverse); border-radius: var(--arrondi-pastille); padding: 8px 18px; font-size: 18px; font-weight: 700; overflow-wrap: anywhere; }
+.attente p { color: var(--sourd); line-height: 1.45; max-width: 320px; }
+.attente .compte { font-size: 15px; } .attente .compte b { color: var(--encre); font-size: 20px; }
+.regles-tel { list-style: none; text-align: left; background: var(--carte); border-radius: calc(12px * var(--arrondi)); padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: var(--sourd); width: 100%; }
+.regles-tel b { color: var(--encre); }
+
+/* question */
+.q-texte { font-size: 19px; font-weight: 600; line-height: 1.3; }
+.q-texte.long { font-size: 17px; }
+.temps { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+.temps .piste { height: 8px; border-radius: calc(4px * var(--arrondi)); background: var(--piste); overflow: hidden; }
+.temps .piste i { display: block; height: 100%; background: var(--principal); }
+.temps span { font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
+.temps.tard i { background: var(--attention); } .temps.tard span { color: var(--attention); }
+.choix { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(0, 1fr); gap: 10px; }
+.choix.deux { grid-template-columns: 1fr; }
+.choix button { position: relative; border: 0; border-radius: calc(16px * var(--arrondi)); color: var(--texte-inverse); padding: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; min-height: 0; overflow: hidden; }
+.choix button b { display: flex; align-items: center; gap: 10px; font-size: 44px; line-height: 1; }
+.choix button .txt { font-size: 15px; line-height: 1.3; }
+.choix button.choisi { outline: calc(5px * var(--contour)) solid var(--principal); outline-offset: 3px; }
+.choix.envoye button:not(.choisi) { opacity: .5; }
+.choix button .envoyee { position: absolute; top: 8px; right: 8px; background: var(--carte); color: var(--encre); border-radius: var(--arrondi-pastille); padding: 3px 10px; font-size: 13px; font-weight: 700; }
+.note { font-size: 14px; color: var(--sourd); text-align: center; line-height: 1.35; }
+.note b { color: var(--encre); }
+
+/* carte plein écran « à lever au signal » : lettre et forme lisibles du fond de la salle */
+#full { position: fixed; inset: 0; z-index: 10; width: 100%; border: 0; color: var(--texte-inverse); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4vmin; }
+#full .lettre { font-size: 72vmin; font-weight: 800; line-height: .85; }
+#full .sym { width: 36vmin; height: 36vmin; }
+#full .envoyee { position: absolute; top: max(16px, env(safe-area-inset-top)); background: var(--carte); color: var(--encre); border-radius: var(--arrondi-pastille); padding: 4px 14px; font-size: 15px; font-weight: 700; }
+#full small { position: absolute; bottom: max(20px, env(safe-area-inset-bottom)); left: 16px; right: 16px; font-size: 16px; }
+@media (orientation: landscape) { #full { flex-direction: row; gap: 8vmin; } #full .lettre { font-size: 62vmin; } }
+
+/* résultat d'une question */
+.verdict { border-radius: calc(20px * var(--arrondi)); color: var(--texte-inverse); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 22px 16px; animation: tombe .3s ease-out both; }
+.verdict.juste { background: var(--juste); } .verdict.faux { background: var(--faux); } .verdict.sans { background: var(--sourd); }
+.verdict .icone { width: 76px; height: 76px; border-radius: 50%; background: var(--carte); display: grid; place-items: center; font-size: 46px; font-weight: 800; line-height: 1; }
+.verdict.juste .icone { color: var(--juste); } .verdict.faux .icone { color: var(--faux); } .verdict.sans .icone { color: var(--sourd); }
+.verdict .mot { font-size: 34px; font-weight: 800; }
+@keyframes tombe { from { transform: scale(.92); opacity: 0; } }
+.gain { text-align: center; font-size: 34px; font-weight: 800; color: var(--juste); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.gain small { display: block; font-size: 14px; font-weight: 500; color: var(--sourd); margin-top: 6px; }
+.serie { text-align: center; color: var(--attention); font-weight: 700; font-size: 15px; }
+.bonne-rep { background: var(--carte); border-radius: calc(14px * var(--arrondi)); padding: 14px 16px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 6px 12px; align-items: center; }
+.bonne-rep .titre { grid-column: 1 / -1; font-size: 14px; color: var(--sourd); }
+.pastille { display: inline-flex; align-items: center; gap: 6px; color: var(--texte-inverse); border-radius: calc(10px * var(--arrondi)); padding: 6px 12px; font-size: 20px; font-weight: 800; }
+.bonne-rep .lib { font-size: 17px; font-weight: 700; line-height: 1.25; }
+.bonne-rep .vous { grid-column: 1 / -1; font-size: 14px; color: var(--sourd); display: flex; align-items: center; gap: 8px; }
+.bonne-rep .vous .pastille { font-size: 14px; padding: 3px 8px; }
+/* Carte de rang : lue juste après le verdict, donc posée dessous (et non collée en bas d'écran) ;
+   rang + total sur une ligne, écart avec le joueur devant sur toute la largeur. */
+.place { margin-top: 4px; background: var(--carte); border-radius: calc(14px * var(--arrondi)); padding: 14px 16px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 10px 14px; align-items: baseline; }
+.place .rg { font-size: 40px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.place .rg small { font-size: 16px; font-weight: 500; color: var(--sourd); }
+.place .total { font-size: 15px; color: var(--sourd); text-align: right; } .place .total b { color: var(--encre); font-size: 18px; }
+.place .ecart { grid-column: 1 / -1; padding-top: 10px; border-top: calc(1px * var(--contour)) solid var(--piste); font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; } .place .ecart b { font-variant-numeric: tabular-nums; }
+
+/* fin */
+.fin { justify-content: center; align-items: center; text-align: center; }
+.medaille { width: 132px; height: 132px; border-radius: 50%; display: grid; place-items: center; font-size: 46px; font-weight: 800; color: var(--encre); box-shadow: inset 0 0 0 calc(8px * var(--contour)) var(--reflet-medaille); }
+.medaille.or { background: var(--or); color: var(--texte-or); } .medaille.argent { background: var(--argent); color: var(--texte-argent); } .medaille.bronze { background: var(--bronze); color: var(--texte-bronze); } .medaille.aucune { background: var(--carte); box-shadow: inset 0 0 0 calc(4px * var(--contour)) var(--trait); }
+.fin .sur { font-size: 18px; color: var(--sourd); }
+.fin .titre-m { font-size: 22px; font-weight: 800; }
+.fin .chiffres { font-size: 16px; color: var(--sourd); line-height: 1.5; }
+.fin .chiffres b { color: var(--encre); }
+.fin .place { margin-top: 0; width: 100%; text-align: left; }
+
+/* hors maquette */
+.carte .erreur { font-size: 14px; color: var(--faux); }
+.choix button b .sym { width: .7em; height: .7em; }
+.jeu.p1 .q-texte { font-size: 16px; } .jeu.p1 .choix button .txt { font-size: 13px; } .jeu.p1 .choix button b { font-size: 34px; }
+.jeu.p2 { gap: 8px; } .jeu.p2 .q-texte { font-size: 14px; } .jeu.p2 .choix button { padding: 6px; gap: 4px; } .jeu.p2 .choix button .txt { font-size: 12px; } .jeu.p2 .choix button b { font-size: 24px; }
+
+/* explication à la révélation : seule zone qui peut rétrécir et, en dernier recours, défiler */
+.resultat > * { flex: none; }
+.resultat > .explication { flex: 0 1 auto; min-height: 56px; overflow-y: auto; overscroll-behavior: contain; background: var(--carte); border-left: calc(5px * var(--contour)) solid var(--juste); border-radius: calc(12px * var(--arrondi)); padding: 10px 14px; font-size: 16px; line-height: 1.4; overflow-wrap: anywhere; }
+
+/* petits téléphones : verdict sur une ligne pour garder l'explication et le rang à l'écran */
+@media (max-height: 740px) {
+  .resultat { gap: 10px; }
+  .verdict { flex-direction: row; gap: 12px; padding: 12px 16px; border-radius: calc(16px * var(--arrondi)); }
+  .verdict .icone { width: 44px; height: 44px; font-size: 28px; }
+  .verdict .mot { font-size: 26px; }
+  .gain { font-size: 28px; }
+  .place { margin-top: 0; padding: 10px 14px; gap: 8px 12px; }
+  .place .rg { font-size: 30px; }
+  .attente, .fin { gap: 8px; }
+  .medaille { width: 96px; height: 96px; font-size: 34px; }
+}
+@media (prefers-reduced-motion: reduce) { .tel *, .tel *::before { animation: none !important; transition: none !important; } }
